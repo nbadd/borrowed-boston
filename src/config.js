@@ -90,6 +90,7 @@ export const DISCOVERY = {
   pageSize: 30,
   // NYT bestseller lists used as seeds when NYT_API_KEY is set.
   nytLists: ['hardcover-fiction', 'hardcover-nonfiction', 'trade-fiction-paperback', 'paperback-nonfiction'],
+  backfillPerRun: 40, // titles per run whose cover, description and tags are looked up
   minHoldsToAdmit: 5, // a candidate needs some demand before it joins the pool
 };
 

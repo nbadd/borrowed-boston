@@ -98,6 +98,9 @@ test('real BPL catalog responses parse correctly', async () => {
   assert.equal(search.bibs[0].holds, 161);
   assert.ok(isAdultBook(search.bibs[0]));
   assert.ok(search.bibs[0].cover.startsWith('https://'));
+  assert.deepEqual(search.bibs[0].tags, ['Fiction', 'Literary', 'Fathers and daughters', 'Stepfathers']);
+  assert.ok(search.bibs[0].description.startsWith('When Daphne Fuller'));
+  assert.ok(!search.bibs[0].description.includes('Provided by publisher'));
 });
 
 test('real status words are classified', () => {

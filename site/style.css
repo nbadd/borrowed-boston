@@ -19,7 +19,18 @@ td.n, th.n { text-align: right; white-space: nowrap; }
 select { font: 14px Arial, Helvetica, sans-serif; }
 ul { margin: 4px 0; padding-left: 22px; }
 li { margin: 3px 0; }
+td.c { width: 40px; padding: 3px; }
+.thumb, .mini, .big { display: block; border: 1px solid #999; background: #f4f4f4; object-fit: cover; }
+.thumb { width: 36px; height: 54px; }
+.mini { display: inline-block; width: 24px; height: 36px; vertical-align: middle; margin-right: 4px; }
+.big { width: 130px; height: 195px; flex: none; }
+.none { display: inline-block; }
+.tags { font-size: 12px; color: #555; }
+.book { display: flex; gap: 16px; align-items: flex-start; }
+.book h2 { margin-top: 0; }
+.favs { list-style: none; padding-left: 0; }
 @media (max-width: 520px) {
+  .big { width: 90px; height: 135px; }
   body { padding: 10px; font-size: 14px; }
   .hide-sm { display: none; }
 }

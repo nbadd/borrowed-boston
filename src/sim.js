@@ -92,7 +92,8 @@ export function createSimCatalog({ seed = 7, start = Date.UTC(2026, 9, 10), titl
     transit: { status: 'UNAVAILABLE', localisedStatus: 'In transit' },
   };
   const bibJson = (b) => ({
-    briefInfo: { id: b.id, title: b.title, authors: [b.author], isbns: [b.isbn], format: 'BK', audiences: ['adult'], publicationDate: String(b.year), groupKey: `g-${b.id}` },
+    briefInfo: { id: b.id, title: b.title, authors: [b.author], contentType: 'FICTION', genreForm: ['Novels'], subjectHeadings: ['Fiction/Literary', 'Families Fiction'],
+      description: `"A sample description of ${b.title}."--Provided by publisher.`, isbns: [b.isbn], format: 'BK', audiences: ['adult'], publicationDate: String(b.year), groupKey: `g-${b.id}` },
     availability: { totalCopies: b.copies.length, availableCopies: b.copies.filter((c) => c.state === 'available').length },
     holds: b.holds,
   });

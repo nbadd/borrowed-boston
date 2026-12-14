@@ -80,10 +80,46 @@ export function parseBib(bib) {
     audiences: info.audiences || info.audience || [],
     groupKey: info.groupKey || null,
     cover: (info.jacket && (info.jacket.medium || info.jacket.large)) || null,
+    description: cleanDescription(info.description),
+    tags: makeTags(info),
     holds: firstNumber(bib, FIELD_PATHS.holds),
     totalCopies: firstNumber(bib, ['availability.totalCopies']),
     availableCopies: firstNumber(bib, ['availability.availableCopies']),
   };
+}
+
+// The catalog's description is usually the publisher's blurb, in quotes,
+// ending "--Provided by publisher." Keep it short.
+export function cleanDescription(d) {
+  if (!d || typeof d !== 'string') return null;
+  let t = d.replace(/\s*--\s*(Provided by publisher|Publisher'?s? description|Amazon\.com)\.?\s*$/i, '').trim();
+  t = t.replace(/^["“]+|["”]+$/g, '').trim();
+  if (t.length > 900) t = t.slice(0, 900).replace(/\s+\S*$/, '') + '…';
+  return t || null;
+}
+
+// A few readable tags: fiction or nonfiction, the bookstore-style category
+// ("Fiction/Literary" becomes "Literary"), specific genres, then topics.
+const GENERIC = /^(novels?|fiction|nonfiction|non-fiction|text|large type books|electronic books|books|print books|literature)$/i;
+const BLAND = /interpersonal relations|man-woman relationships|social life and customs|manners and customs|united states|^women$|^men$/i;
+export function makeTags(info) {
+  const out = [];
+  const add = (t) => {
+    t = String(t || '').replace(/\s+/g, ' ').replace(/[.,;]$/, '').trim();
+    if (!t || t.length > 32) return;
+    if (!out.some((x) => x.toLowerCase() === t.toLowerCase())) out.push(t[0].toUpperCase() + t.slice(1));
+  };
+  if (info.contentType === 'FICTION') add('Fiction');
+  else if (info.contentType === 'NONFICTION') add('Nonfiction');
+  const subjects = [].concat(info.subjectHeadings || []);
+  for (const h of subjects) if (h.includes('/')) h.split('/').slice(1).forEach((x) => { if (!GENERIC.test(x.trim()) && !/^general$/i.test(x.trim())) add(x); });
+  for (const g of [].concat(info.genreForm || [])) if (!GENERIC.test(g.trim())) add(g.replace(/\s+fiction$/i, ' fiction'));
+  for (const h of subjects) {
+    if (out.length >= 4 || h.includes('/')) continue;
+    const topic = h.replace(/\s+(Fiction|Juvenile fiction|Biography|History|Drama|Poetry)$/i, '').replace(/\s+--.*$/, '');
+    if (topic.split(' ').length <= 4 && !BLAND.test(topic)) add(topic);
+  }
+  return out.slice(0, 4);
 }
 
 function cleanTitle(t) {

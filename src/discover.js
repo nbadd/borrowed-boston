@@ -13,6 +13,13 @@ export function workKey(b) {
   return `${n(b.title)}|${n(String(b.author).split(',')[0])}`;
 }
 
+function fillDetails(t, b) {
+  if (!t.cover && b.cover) t.cover = b.cover;
+  if (!t.description && b.description) t.description = b.description;
+  else if (t.description === undefined) t.description = b.description ?? null;
+  if ((!t.tags || !t.tags.length) && b.tags && b.tags.length) t.tags = b.tags;
+}
+
 async function nytIsbns(fetchImpl, key) {
   const isbns = new Set();
   for (const list of DISCOVERY.nytLists) {
@@ -81,8 +88,25 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
     } catch (e) { log(`seed "${q}" failed: ${e.message}`); }
   }
 
-  // Mark rediscovered titles so they aren't retired.
-  for (const id of candidates.keys()) if (pool.titles[id]) pool.titles[id].lastDiscoveredAt = now;
+  // Mark rediscovered titles so they aren't retired, and fill in any details
+  // (cover, description, tags) they were added without.
+  for (const [id, b] of candidates) {
+    const t = pool.titles[id];
+    if (!t) continue;
+    t.lastDiscoveredAt = now;
+    fillDetails(t, b);
+  }
+
+  // Look up details for pool titles still missing them, a few per run.
+  const missing = Object.values(pool.titles).filter((t) => t.description === undefined).slice(0, DISCOVERY.backfillPerRun);
+  for (const t of missing) {
+    if (client.blocked) break;
+    try {
+      const r = await client.search(t.isbn || `${t.title} ${String(t.author).split(',')[0]}`, { searchType: 'keyword', limit: 5, filters: { f_FORMAT: 'BK' } });
+      const hit = r.bibs.find((b) => b.id === t.id) || r.bibs.find((b) => workKey(b) === workKey(t));
+      if (hit) fillDetails(t, hit); else t.description = null; // looked, nothing found
+    } catch (e) { log(`details for "${t.title}" failed: ${e.message}`); }
+  }
 
   const inPool = new Set(Object.values(pool.titles).map(workKey));
   const fresh = [...candidates.values()]
@@ -107,7 +131,8 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
     if (inPool.has(k)) continue;
     inPool.add(k);
     pool.titles[b.id] = {
-      id: b.id, title: b.title, subtitle: b.subtitle, author: b.author, isbn: b.isbn, year: b.year, groupKey: b.groupKey, cover: b.cover,
+      id: b.id, title: b.title, subtitle: b.subtitle, author: b.author, isbn: b.isbn, year: b.year, groupKey: b.groupKey,
+      cover: b.cover, description: b.description ?? null, tags: b.tags || [],
       source: b.source, admittedAt: now, lastDiscoveredAt: now,
     };
     pool.admissions.push(now);

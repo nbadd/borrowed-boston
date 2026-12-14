@@ -249,6 +249,7 @@ export function computeRankings({ rows, pool, now = Date.now(), lastScanAt = nul
       .sort((x, y) => y.total - x.total);
     books[id] = {
       id, title: t.title, author: t.author, year: t.year, isbn: t.isbn,
+      description: t.description || null, tags: t.tags || [],
       url: LIBRARY.recordUrl(id),
       cover: t.cover || (t.isbn ? `https://covers.openlibrary.org/b/isbn/${t.isbn}-M.jpg?default=false` : null),
       holds: s.holds, total: s.total, onOrder: s.onOrder, available: s.available, loans: s.loans, pressure: s.pressure,

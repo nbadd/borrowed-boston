@@ -13,6 +13,21 @@ function title(id) {
   const b = D.books[id];
   return b ? `<a href="#book-${esc(b.id)}">${esc(b.title)}</a>` : '';
 }
+// Cover from the library's catalog, then Open Library by ISBN, then a blank box.
+// The catalog's image service sends a 1-pixel image when it has no cover.
+function cover(b, cls = 'thumb') {
+  if (!b) return '';
+  const ol = b.isbn ? `https://covers.openlibrary.org/b/isbn/${encodeURIComponent(b.isbn)}-M.jpg?default=false` : '';
+  const src = b.cover || ol;
+  if (!src) return `<span class="${cls} none"></span>`;
+  return `<img class="${cls}" src="${esc(src)}" data-alt="${esc(src === ol ? '' : ol)}" alt="" loading="lazy" onload="coverCheck(this)" onerror="coverFail(this)">`;
+}
+window.coverFail = (img) => {
+  const alt = img.dataset.alt;
+  if (alt) { img.dataset.alt = ''; img.src = alt; } else img.replaceWith(Object.assign(document.createElement('span'), { className: img.className + ' none' }));
+};
+window.coverCheck = (img) => { if (img.naturalWidth < 10) window.coverFail(img); };
+const tags = (b) => (b?.tags || []).length ? `<br><span class="tags">${b.tags.map(esc).join(' &middot; ')}</span>` : '';
 const branchLink = (code) => `<a href="#branch-${esc(code)}">${esc(branchName(code))}</a>`;
 function ago(ms) {
   if (!ms) return 'never';
@@ -27,14 +42,14 @@ function home() {
   const t = D.totals;
   const outPct = t.copies ? Math.round((t.out / t.copies) * 100) : 0;
   const popular = D.popular.length ? `<table>
-    <tr><th class="n">#</th><th>Title</th><th class="hide-sm">Author</th><th class="n">On shelf</th><th class="n">Holds</th></tr>
-    ${D.popular.map((s, i) => `<tr><td class="n">${i + 1}</td><td>${title(s.id)}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td>
+    <tr><th class="n">#</th><th></th><th>Title</th><th class="hide-sm">Author</th><th class="n">On shelf</th><th class="n">Holds</th></tr>
+    ${D.popular.map((s, i) => `<tr><td class="n">${i + 1}</td><td class="c">${cover(D.books[s.id])}</td><td>${title(s.id)}${tags(D.books[s.id])}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td>
       <td class="n">${fmt(s.available)} of ${fmt(s.total)}</td><td class="n">${fmt(s.holds)}</td></tr>`).join('')}
     </table>` : '<p>Nothing to rank yet.</p>';
   const soon = (D.comingSoon || []).length ? `<h2>Most requested, not out yet</h2>
     <p class="small">Copies are still on order or being processed, and holds are already lining up.</p>
-    <table><tr><th>Title</th><th class="hide-sm">Author</th><th class="n">Holds</th><th class="n">Copies coming</th></tr>
-    ${D.comingSoon.map((s) => `<tr><td>${title(s.id)}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td><td class="n">${fmt(s.holds)}</td><td class="n">${fmt(s.onOrder)}</td></tr>`).join('')}
+    <table><tr><th></th><th>Title</th><th class="hide-sm">Author</th><th class="n">Holds</th><th class="n">Copies coming</th></tr>
+    ${D.comingSoon.map((s) => `<tr><td class="c">${cover(D.books[s.id])}</td><td>${title(s.id)}${tags(D.books[s.id])}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td><td class="n">${fmt(s.holds)}</td><td class="n">${fmt(s.onOrder)}</td></tr>`).join('')}
     </table>` : '';
   return `<p>Tracking <b>${fmt(t.titles)}</b> titles. <b>${outPct}%</b> of their ${fmt(t.copies)} copies are checked out${t.onOrder ? `, ${fmt(t.onOrder)} more copies are on order` : ''}, and <b>${fmt(t.holds)}</b> holds are waiting.</p>
     <h2>Most popular</h2>
@@ -47,7 +62,7 @@ function neighborhoods() {
     <p class="small">Books in the top five at two or more branches in the same part of the city.</p>
     ${D.regions.map((r) => `<h3>${esc(r.name)}</h3>
       <p class="small">${r.branches.map(branchLink).join(', ')}</p>
-      ${r.favorites.length ? `<ul>${r.favorites.map((f) => `<li>${title(f.id)} by ${esc(author(D.books[f.id]?.author))}: top five at ${f.branches.map(branchLink).join(', ')}</li>`).join('')}</ul>`
+      ${r.favorites.length ? `<ul class="favs">${r.favorites.map((f) => `<li>${cover(D.books[f.id], 'mini')} ${title(f.id)} by ${esc(author(D.books[f.id]?.author))}: top five at ${f.branches.map(branchLink).join(', ')}</li>`).join('')}</ul>`
         : '<p class="small"><i>No shared favorite yet.</i></p>'}`).join('')}`;
 }
 
@@ -55,10 +70,14 @@ function book(id) {
   const b = D.books[id];
   if (!b) return '<p>This book isn\'t in the current rankings. <a href="#home">Back to home</a>.</p>';
   return `<p class="small"><a href="#home" onclick="if (history.length > 1) { history.back(); return false; }">&laquo; Back</a></p>
+    <div class="book">${cover(b, 'big')}<div>
     <h2>${esc(b.title)}</h2>
     <p>by ${esc(author(b.author))}${b.year ? `, ${esc(b.year)}` : ''}</p>
+    ${(b.tags || []).length ? `<p class="tags">${b.tags.map(esc).join(' &middot; ')}</p>` : ''}
     <p><b>${fmt(b.holds)}</b> holds. <b>${fmt(b.available)}</b> of ${fmt(b.total)} copies on the shelf${b.onOrder ? `, ${fmt(b.onOrder)} more on order` : ''}.${b.borrows28 ? ` ${fmt(b.borrows28)} checkouts seen in the last 28 days.` : ''}</p>
     <p><a href="${esc(b.url)}" rel="noopener">Place a hold at Boston Public Library</a></p>
+    </div></div>
+    ${b.description ? `<h3>About the book</h3><p>${esc(b.description)}</p><p class="small">Description from the publisher, via the library catalog.</p>` : ''}
     <h3>Where the copies are</h3>
     <table><tr><th>Branch</th><th class="n">Copies</th><th class="n">On shelf</th><th class="n">Out</th><th class="n hide-sm">Holdshelf</th><th class="n hide-sm">On order</th></tr>
     ${b.branches.map((x) => `<tr><td>${branchLink(x.code)}</td><td class="n">${x.total}</td><td class="n">${x.available}</td><td class="n">${x.out}</td><td class="n hide-sm">${x.held}</td><td class="n hide-sm">${x.onOrder || ''}</td></tr>`).join('')}
@@ -76,8 +95,8 @@ function branch(code) {
     <p class="small">${region ? `${esc(region.name)}. ` : ''}Other branch: <select id="bsel" aria-label="Choose a branch">${options}</select></p>
     <p>${fmt(b.copies)} copies of tracked books belong to this branch, and ${b.copies ? Math.round((b.out / b.copies) * 100) : 0}% are checked out.</p>
     <h3>Most popular here</h3>
-    ${b.popular.length ? `<table><tr><th class="n">#</th><th>Title</th><th class="hide-sm">Author</th><th class="n">On shelf here</th></tr>
-    ${b.popular.map((s, i) => `<tr><td class="n">${i + 1}</td><td>${title(s.id)}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td><td class="n">${fmt(s.available)} of ${fmt(s.total)}</td></tr>`).join('')}
+    ${b.popular.length ? `<table><tr><th class="n">#</th><th></th><th>Title</th><th class="hide-sm">Author</th><th class="n">On shelf here</th></tr>
+    ${b.popular.map((s, i) => `<tr><td class="n">${i + 1}</td><td class="c">${cover(D.books[s.id])}</td><td>${title(s.id)}${tags(D.books[s.id])}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td><td class="n">${fmt(s.available)} of ${fmt(s.total)}</td></tr>`).join('')}
     </table>` : '<p>Nothing to rank yet.</p>'}
     <p class="small">Counts only copies that belong to this branch.</p>`;
 }
