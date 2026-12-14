@@ -8,6 +8,7 @@
 import { SCORE, BRANCHES, BRANCH_BY_CODE, DISPLAY_REGIONS, LIBRARY } from './config.js';
 import { fromRow } from './store.js';
 import { workKey, retire } from './discover.js';
+import { cleanTitle } from './catalog.js';
 
 const DAY = 86400000;
 const ln1p = Math.log1p;
@@ -249,7 +250,7 @@ export function computeRankings({ rows, pool, now = Date.now(), lastScanAt = nul
       .map(([code, c]) => ({ code, total: c.available + c.out + c.held + c.transit, onOrder: c.total - (c.available + c.out + c.held + c.transit), available: c.available, out: c.out, held: c.held }))
       .sort((x, y) => y.total - x.total);
     books[id] = {
-      id, title: t.title, author: t.author, year: t.year, isbn: t.isbn,
+      id, title: cleanTitle(t.title), author: t.author, year: t.year, isbn: t.isbn,
       description: t.description || null, tags: t.tags || [],
       url: LIBRARY.recordUrl(id),
       cover: t.cover || (t.isbn ? `https://covers.openlibrary.org/b/isbn/${t.isbn}-M.jpg?default=false` : null),

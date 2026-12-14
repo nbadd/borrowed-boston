@@ -123,8 +123,16 @@ export function makeTags(info) {
   return out.slice(0, 4);
 }
 
-function cleanTitle(t) {
-  return t.replace(/\s*[/:;]\s*$/, '').trim();
+// Strip edition noise the catalog sometimes puts in titles: "(Deluxe Limited
+// Edition) (Original)", "[Large Print]", and a trailing ": A Novel".
+const EDITION = /\s*[(\[][^)\]]*\b(edition|original|large print|large type|paperback|hardcover|unabridged|book club|tie-in|export|international|reprint)\b[^)\]]*[)\]]/gi;
+export function cleanTitle(t) {
+  return String(t || '')
+    .replace(EDITION, '')
+    .replace(/\s*:\s*(a|an)\s+(novel|memoir|thriller|mystery|novella|love story|romance)\s*$/i, '')
+    .replace(/\s*[/:;]\s*$/, '')
+    .replace(/\s{2,}/g, ' ')
+    .trim();
 }
 
 export function parseSearch(json) {

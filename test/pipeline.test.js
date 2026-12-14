@@ -171,3 +171,15 @@ test('a full pool swaps its weakest titles for candidates with clearly more dema
   assert.equal(Object.keys(after.relegated).length, 5 - quietLeft);
   assert.ok(store.readState().lastDiscovery.relegated > 0);
 });
+
+test('edition noise is stripped from titles', async () => {
+  const { cleanTitle } = await import('../src/catalog.js');
+  assert.equal(cleanTitle('Friend Request (Deluxe Limited Edition) (Original)'), 'Friend Request');
+  assert.equal(cleanTitle('Bad Idea (Standard Edition)'), 'Bad Idea');
+  assert.equal(cleanTitle('The Society Of Forgotten Wives (Original)'), 'The Society Of Forgotten Wives');
+  assert.equal(cleanTitle('Whistler [Large Print]'), 'Whistler');
+  assert.equal(cleanTitle('To Grieve Is To Carry Another Time: A Memoir'), 'To Grieve Is To Carry Another Time');
+  assert.equal(cleanTitle('The Witch Of Wall Street: A Novel Of The Gilded Age'), 'The Witch Of Wall Street: A Novel Of The Gilded Age');
+  assert.equal(cleanTitle("27 Stars: A Women's Murder Club Thriller"), "27 Stars: A Women's Murder Club Thriller");
+  assert.equal(cleanTitle('The Occidental Book[s] of the Dead'), 'The Occidental Book[s] of the Dead');
+});
