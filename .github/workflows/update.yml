@@ -7,11 +7,6 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
-    inputs:
-      discover:
-        description: 'Run discovery even if it ran in the last 20 hours'
-        type: boolean
-        default: false
 
 permissions:
   contents: write
@@ -26,20 +21,17 @@ jobs:
   update:
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    environment:
-      name: github-pages
-      url: ${{ steps.deploy.outputs.page_url }}
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
         with:
           node-version: 22
       - name: Discover, scan and score
-        # A push to main (a code change) only redeploys; scheduled and manual runs scan.
+        # A push (a code change) only republishes; scheduled and manual runs scan.
         if: github.event_name != 'push'
         env:
           NYT_API_KEY: ${{ secrets.NYT_API_KEY }}
-        run: node src/run.js update ${{ inputs.discover && '--discover' || '' }}
+        run: node src/run.js update
       - name: Commit data
         if: github.event_name != 'push'
         run: |
@@ -47,10 +39,20 @@ jobs:
           git config user.email "rankings-bot@users.noreply.github.com"
           git add data site/data
           git diff --cached --quiet || git commit -m "Update rankings $(date -u +'%Y-%m-%d %H:%M') [skip ci]"
-          git push
+          git pull --rebase && git push
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: site
+
+  # Publishing is its own job, as in GitHub's template: deploying in the same
+  # job as the upload can fail with "No artifacts named github-pages".
+  deploy:
+    needs: update
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
       - id: deploy
         uses: actions/deploy-pages@v4
