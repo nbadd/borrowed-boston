@@ -401,9 +401,8 @@
    "ok": true
   },
   "S75C9771689": {
-   "at": 1797237619465,
-   "ok": false,
-   "error": "HTTP 500"
+   "at": 1797248993318,
+   "ok": true
   },
   "S75C9766733": {
    "at": 1797247724642,
@@ -1620,343 +1619,343 @@
    "ok": true
   },
   "S75C8991973": {
-   "at": 1797239259451,
+   "at": 1797248995212,
    "ok": true
   },
   "S75C8978046": {
-   "at": 1797239261529,
+   "at": 1797248997279,
    "ok": true
   },
   "S75C8863477": {
-   "at": 1797239263563,
+   "at": 1797248999211,
    "ok": true
   },
   "S75C8976796": {
-   "at": 1797239265616,
+   "at": 1797249001291,
    "ok": true
   },
   "S75C9687033": {
-   "at": 1797239267588,
+   "at": 1797249003250,
    "ok": true
   },
   "S75C9051551": {
-   "at": 1797239269529,
+   "at": 1797249005160,
    "ok": true
   },
   "S75C8363946": {
-   "at": 1797239271588,
+   "at": 1797249007119,
    "ok": true
   },
   "S75C8394905": {
-   "at": 1797239273548,
+   "at": 1797249009377,
    "ok": true
   },
   "S75C9724086": {
-   "at": 1797239275601,
+   "at": 1797249011187,
    "ok": true
   },
   "S75C9771660": {
-   "at": 1797239277668,
+   "at": 1797249013049,
    "ok": true
   },
   "S75C9688003": {
-   "at": 1797239279554,
+   "at": 1797249014871,
    "ok": true
   },
   "S75C9707995": {
-   "at": 1797239281517,
+   "at": 1797249016913,
    "ok": true
   },
   "S75C9750980": {
-   "at": 1797239283565,
+   "at": 1797249018723,
    "ok": true
   },
   "S75C9724417": {
-   "at": 1797239285533,
+   "at": 1797249020619,
    "ok": true
   },
   "S75C6404599": {
-   "at": 1797239287746,
+   "at": 1797249022510,
    "ok": true
   },
   "S75C8689944": {
-   "at": 1797239289795,
+   "at": 1797249024517,
    "ok": true
   },
   "S75C8413337": {
-   "at": 1797239291854,
+   "at": 1797249026655,
    "ok": true
   },
   "S75C9358180": {
-   "at": 1797239293818,
+   "at": 1797249028690,
    "ok": true
   },
   "S75C9596219": {
-   "at": 1797239295933,
+   "at": 1797249031636,
    "ok": true
   },
   "S75C9011889": {
-   "at": 1797239320587,
+   "at": 1797249036831,
    "ok": true
   },
   "S75C8726105": {
-   "at": 1797239323623,
+   "at": 1797249039230,
    "ok": true
   },
   "S75C9653006": {
-   "at": 1797239325630,
+   "at": 1797249042468,
    "ok": true
   },
   "S75C9576044": {
-   "at": 1797239327627,
+   "at": 1797249046393,
    "ok": true
   },
   "S75C8884403": {
-   "at": 1797239329586,
+   "at": 1797249050062,
    "ok": true
   },
   "S75C9561319": {
-   "at": 1797239331503,
+   "at": 1797249052708,
    "ok": true
   },
   "S75C9609941": {
-   "at": 1797239333396,
+   "at": 1797249055263,
    "ok": true
   },
   "S75C8965344": {
-   "at": 1797239336277,
+   "at": 1797249057729,
    "ok": true
   },
   "S75C8305587": {
-   "at": 1797239338660,
+   "at": 1797249059734,
    "ok": true
   },
   "S75C8501030": {
-   "at": 1797239341923,
+   "at": 1797249061558,
    "ok": true
   },
   "S75C9785667": {
-   "at": 1797239345476,
+   "at": 1797249063372,
    "ok": true
   },
   "S75C9715790": {
-   "at": 1797239349523,
+   "at": 1797249065208,
    "ok": true
   },
   "S75C8559750": {
-   "at": 1797239358842,
+   "at": 1797249067210,
    "ok": true
   },
   "S75C9012694": {
-   "at": 1797239365570,
+   "at": 1797249069057,
    "ok": true
   },
   "S75C8722719": {
-   "at": 1797239367494,
+   "at": 1797249070934,
    "ok": true
   },
   "S75C8897176": {
-   "at": 1797239369388,
+   "at": 1797249072958,
    "ok": true
   },
   "S75C8974750": {
-   "at": 1797239372304,
+   "at": 1797249074826,
    "ok": true
   },
   "S75C8428064": {
-   "at": 1797239374424,
+   "at": 1797249076652,
    "ok": true
   },
   "S75C8413339": {
-   "at": 1797239377286,
+   "at": 1797249078460,
    "ok": true
   },
   "S75C9687023": {
-   "at": 1797239382029,
+   "at": 1797249080288,
    "ok": true
   },
   "S75C9561279": {
-   "at": 1797239402570,
+   "at": 1797249082136,
    "ok": true
   },
   "S75C9338160": {
-   "at": 1797239404455,
+   "at": 1797249083997,
    "ok": true
   },
   "S75C8771552": {
-   "at": 1797239407458,
+   "at": 1797249085895,
    "ok": true
   },
   "S75C8684394": {
-   "at": 1797239418558,
+   "at": 1797249087753,
    "ok": true
   },
   "S75C8566286": {
-   "at": 1797239420434,
+   "at": 1797249089647,
    "ok": true
   },
   "S75C9665184": {
-   "at": 1797239423138,
+   "at": 1797249091554,
    "ok": true
   },
   "S75C9636907": {
-   "at": 1797239425586,
+   "at": 1797249093449,
    "ok": true
   },
   "S75C9807711": {
-   "at": 1797239427574,
+   "at": 1797249095434,
    "ok": true
   },
   "S75C9787218": {
-   "at": 1797239429415,
+   "at": 1797249097988,
    "ok": true
   },
   "S75C9759370": {
-   "at": 1797239431231,
+   "at": 1797249104095,
    "ok": true
   },
   "S75C9763821": {
-   "at": 1797239434110,
+   "at": 1797249106722,
    "ok": true
   },
   "S75C9727563": {
-   "at": 1797239436782,
+   "at": 1797249110865,
    "ok": true
   },
   "S75C8974752": {
-   "at": 1797239439772,
+   "at": 1797249131365,
    "ok": true
   },
   "S75C9411505": {
-   "at": 1797239443182,
+   "at": 1797249133321,
    "ok": true
   },
   "S75C8233791": {
-   "at": 1797239453549,
+   "at": 1797249135334,
    "ok": true
   },
   "S75C8931678": {
-   "at": 1797239463006,
+   "at": 1797249137194,
    "ok": true
   },
   "S75C8651919": {
-   "at": 1797239465250,
+   "at": 1797249139086,
    "ok": true
   },
   "S75C8877300": {
-   "at": 1797239467135,
+   "at": 1797249141084,
    "ok": true
   },
   "S75C9075152": {
-   "at": 1797239469221,
+   "at": 1797249143091,
    "ok": true
   },
   "S75C8574741": {
-   "at": 1797239471764,
+   "at": 1797249144890,
    "ok": true
   },
   "S75C9665206": {
-   "at": 1797239474134,
+   "at": 1797249146880,
    "ok": true
   },
   "S75C9586111": {
-   "at": 1797239476831,
+   "at": 1797249148933,
    "ok": true
   },
   "S75C8399852": {
-   "at": 1797239479049,
+   "at": 1797249150786,
    "ok": true
   },
   "S75C9075199": {
-   "at": 1797239480984,
+   "at": 1797249152630,
    "ok": true
   },
   "S75C8712578": {
-   "at": 1797239482834,
+   "at": 1797249154534,
    "ok": true
   },
   "S75C8411851": {
-   "at": 1797239484922,
+   "at": 1797249156361,
    "ok": true
   },
   "S75C8433552": {
-   "at": 1797239486751,
+   "at": 1797249158206,
    "ok": true
   },
   "S75C9687026": {
-   "at": 1797239488771,
+   "at": 1797249160077,
    "ok": true
   },
   "S75C9628992": {
-   "at": 1797239491927,
+   "at": 1797249161934,
    "ok": true
   },
   "S75C9643667": {
-   "at": 1797239494598,
+   "at": 1797249163813,
    "ok": true
   },
   "S75C9668964": {
-   "at": 1797239504132,
+   "at": 1797249165800,
    "ok": true
   },
   "S75C9051597": {
-   "at": 1797239506516,
+   "at": 1797249167795,
    "ok": true
   },
   "S75C9033417": {
-   "at": 1797239510979,
+   "at": 1797249169620,
    "ok": true
   },
   "S75C9075160": {
-   "at": 1797239522161,
+   "at": 1797249171558,
    "ok": true
   },
   "S75C9051555": {
-   "at": 1797239531444,
+   "at": 1797249173491,
    "ok": true
   },
   "S75C8875706": {
-   "at": 1797239534404,
+   "at": 1797249175346,
    "ok": true
   },
   "S75C8564751": {
-   "at": 1797239536613,
+   "at": 1797249177207,
    "ok": true
   },
   "S75C8558588": {
-   "at": 1797239538637,
+   "at": 1797249179082,
    "ok": true
   },
   "S75C9720955": {
-   "at": 1797239540553,
+   "at": 1797249180969,
    "ok": true
   },
   "S75C9785671": {
-   "at": 1797239542373,
+   "at": 1797249182815,
    "ok": true
   },
   "S75C9776911": {
-   "at": 1797239544302,
+   "at": 1797249184737,
    "ok": true
   },
   "S75C9782313": {
-   "at": 1797239546720,
+   "at": 1797249186570,
    "ok": true
   },
   "S75C9761508": {
-   "at": 1797239549367,
+   "at": 1797249188505,
    "ok": true
   },
   "S75C9784579": {
-   "at": 1797239551707,
+   "at": 1797249190348,
    "ok": true
   },
   "S75C9748087": {
-   "at": 1797239554093,
+   "at": 1797249192166,
    "ok": true
   },
   "S75C9708073": {
-   "at": 1797239556377,
+   "at": 1797249193994,
    "ok": true
   },
   "S75C9711459": {
@@ -2121,15 +2120,15 @@
   }
  },
  "lastDiscoveryAt": 1797206932845,
- "lastScanAt": 1797248214972,
+ "lastScanAt": 1797248991346,
  "lastDiscovery": {
-  "at": 1797247793245,
-  "requests": 150,
-  "minutes": 7,
-  "sweepProgress": "571/666 pages",
-  "refusals": 1,
-  "candidates": 3000,
-  "withDemand": 354,
+  "at": 1797249193997,
+  "requests": 120,
+  "minutes": 5.8,
+  "sweepProgress": "665/666 pages",
+  "refusals": 2,
+  "candidates": 2616,
+  "withDemand": 311,
   "admitted": 0,
   "relegated": 0,
   "relegatedExamples": [],
@@ -2139,139 +2138,125 @@
     "sort": "relevance",
     "pages": 26,
     "found": 639,
-    "withDemand": 278,
-    "error": null
-   },
-   {
-    "query": "science",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "health",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 11,
-    "error": null
-   },
-   {
-    "query": "health",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "psychology",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 18,
-    "error": null
-   },
-   {
-    "query": "psychology",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "self-help",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 14,
-    "error": null
-   },
-   {
-    "query": "self-help",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 2,
-    "error": null
-   },
-   {
-    "query": "business",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 13,
-    "error": null
-   },
-   {
-    "query": "business",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "cooking",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 17,
-    "error": null
-   },
-   {
-    "query": "cooking",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 5,
-    "error": null
-   },
-   {
-    "query": "travel",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "travel",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 4,
+    "withDemand": 284,
     "error": null
    },
    {
     "query": "essays",
     "sort": "newly_acquired",
-    "pages": 13,
-    "found": 325,
-    "withDemand": 9,
+    "pages": 2,
+    "found": 50,
+    "withDemand": 0,
     "error": null
+   },
+   {
+    "query": "essays",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 6,
+    "error": null
+   },
+   {
+    "query": "boston",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 4,
+    "error": null
+   },
+   {
+    "query": "boston",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 6,
+    "error": null
+   },
+   {
+    "query": "massachusetts",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 4,
+    "error": null
+   },
+   {
+    "query": "massachusetts",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 10,
+    "error": null
+   },
+   {
+    "query": "race",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 5,
+    "error": null
+   },
+   {
+    "query": "race",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 3,
+    "error": null
+   },
+   {
+    "query": "religion",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 6,
+    "error": null
+   },
+   {
+    "query": "religion",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 4,
+    "error": null
+   },
+   {
+    "query": "nature",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 7,
+    "error": null
+   },
+   {
+    "query": "nature",
+    "sort": "published_date",
+    "pages": 1,
+    "found": 25,
+    "withDemand": 0,
+    "error": "HTTP 403: catalog is refusing requests"
    }
   ]
  },
  "otherStatuses": {
-  "In-Process / UNAVAILABLE": 8,
-  "On-Order / ON_ORDER": 26
+  "In-Process / UNAVAILABLE": 15
  },
  "unmatchedBranches": [
-  "Malden Public Library",
   "Chelsea Public Library",
-  "BPS- Boston International HS and Newcomers Academy",
-  "BPS- O'Bryant School of Math and Science",
-  "BPL - Central Delivery Desk",
+  "Malden Public Library",
   "BPS- Boston Latin School",
+  "BPS- Madison Park Technical Vocational HS",
   "BPS- Fenway High School",
-  "BPS- Quincy Upper School",
+  "BPS- English High School",
   "Fisher College Library",
-  "BPS- Ruth Batson Academy"
+  "BPS- Boston Adult Technical Academy",
+  "BPS- Boston Latin Academy",
+  "BPS- Quincy Upper School",
+  "BPS- Boston International HS and Newcomers Academy",
+  "BPS- Ruth Batson Academy",
+  "BPS- Boston Collaborative High School"
  ],
- "discoveryCursor": 571,
+ "discoveryCursor": 665,
  "lastFullSweepAt": 1797241395520
 }
