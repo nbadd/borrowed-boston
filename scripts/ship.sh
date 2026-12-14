@@ -4,6 +4,7 @@
 # without screenshots.
 #   ./scripts/ship.sh "What changed"
 #   ./scripts/ship.sh --check        (no commit: just report on the latest run and the site)
+#   ./scripts/ship.sh --update       (no commit: start a full scan run now, wait for it, report)
 set -uo pipefail
 cd "$(dirname "$0")/.."
 REPO=nbadd/borrowed-boston
@@ -19,7 +20,10 @@ exec > >(tee .status/last-ship.txt) 2>&1
 echo "== $(date) =="
 echo "node: $(command -v node || echo 'not found') $(node --version 2>/dev/null)"
 
-if [ "${1:-}" != "--check" ]; then
+if [ "${1:-}" = "--update" ]; then
+  gh workflow run update.yml -R $REPO && echo "Started a full update run (about 15-25 minutes)."
+  sleep 12
+elif [ "${1:-}" != "--check" ]; then
   # GitHub only runs workflows from .github/workflows; updates arrive in setup/.
   if [ -f setup/update.yml ]; then
     mkdir -p .github/workflows && mv setup/update.yml .github/workflows/update.yml && rmdir setup 2>/dev/null

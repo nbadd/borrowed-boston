@@ -64,6 +64,12 @@ export const DISPLAY_REGIONS = REGIONS.map((r) => ({
 export const DISCOVERY = {
   // Catalog searches that feed the candidate pool. Each runs with the adult
   // and book-format filters below.
+  // Read in full on every run, before the sweep. BPL buys extra "Lucky Day"
+  // copies of the titles it expects the most demand for, so this is the
+  // library's own list of what's hot, including older titles still in demand.
+  prioritySearches: [
+    { query: 'callnumber:"LUCKY DAY"', searchType: 'bl', pages: 30 },
+  ],
   // A wide daily sweep. Every search result already carries the holds count
   // and copy totals, so thousands of titles can be compared cheaply; only the
   // 360 with the most demand get the detailed branch-by-branch scans.
@@ -90,8 +96,9 @@ export const DISCOVERY = {
   pageSize: 30,
   // NYT bestseller lists used as seeds when NYT_API_KEY is set.
   nytLists: ['hardcover-fiction', 'hardcover-nonfiction', 'trade-fiction-paperback', 'paperback-nonfiction'],
-  backfillPerRun: 40, // titles per run whose cover, description and tags are looked up
-  minHoldsToAdmit: 5, // a candidate needs some demand before it joins the pool
+  backfillPerRun: 80, // titles per run whose cover, description and tags are looked up
+  // A candidate joins the pool once holds plus copies checked out reach this.
+  minDemandToAdmit: 8,
 };
 
 export const POOL = {
@@ -114,7 +121,7 @@ export const SCAN = {
   concurrency: 1,
   delayMs: 1500, // pause after each request
   rateLimitPauseMs: 90 * 1000, // wait this long after a refusal before one retry
-  cooldownMs: 5 * 60 * 60 * 1000, // after a successful scan
+  cooldownMs: 150 * 60 * 1000, // after a successful scan (runs are every 3 hours)
   failureBackoffMs: 3 * 60 * 60 * 1000,
   userAgent: 'BorrowedInBoston/1.0 (+https://github.com/your-name/borrowed-boston)',
 };

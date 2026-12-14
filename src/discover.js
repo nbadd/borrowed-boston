@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DISCOVERY, POOL } from './config.js';
-import { isAdultBook } from './catalog.js';
+import { isAdultBook, demand } from './catalog.js';
 
 const DAY = 86400000;
 
@@ -48,14 +48,29 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
     if (!candidates.has(b.id)) candidates.set(b.id, { ...b, source });
   };
 
+  // Priority searches: read in full every run.
+  const started = Date.now();
+  let requests = 0;
+  const report = {};
+  for (const q of DISCOVERY.prioritySearches || []) {
+    const r0 = (report[`${q.query}|${q.sort || ''}`] = { query: q.query, sort: q.sort || 'relevance', pages: 0, found: 0, withDemand: 0, error: null });
+    for (let page = 1; page <= q.pages && !client.blocked; page++) {
+      requests++;
+      try {
+        const r = await client.search(q.query, { page, sort: q.sort, searchType: q.searchType });
+        r0.pages++;
+        r.bibs.forEach((b) => { r0.found++; if (demand(b) >= DISCOVERY.minDemandToAdmit) r0.withDemand++; add(b, 'lucky-day'); });
+        if (page >= r.pages) break;
+      } catch (e) { r0.error = e.message; log(`priority search "${q.query}" p${page} failed: ${e.message}`); break; }
+    }
+  }
+
   // One flat list of search pages; each run picks up at the saved cursor.
   const tasks = DISCOVERY.searches.flatMap((q) => Array.from({ length: q.pages }, (_, i) => ({ ...q, page: i + 1 })));
   const state0 = store.readState();
   let cursor = (state0.discoveryCursor || 0) % tasks.length;
-  const started = Date.now();
   const exhausted = new Set();
-  const report = {};
-  let requests = 0, wrapped = false;
+  let wrapped = false;
   for (let n = 0; n < tasks.length; n++) {
     if (Date.now() - started > DISCOVERY.timeBudgetMs || client.blocked) break;
     const t = tasks[cursor];
@@ -63,12 +78,12 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
     if (cursor === 0) wrapped = true;
     const key = `${t.query}|${t.sort}`;
     if (exhausted.has(key)) continue;
-    const r0 = (report[key] ||= { query: t.query, sort: t.sort, pages: 0, found: 0, withHolds: 0, error: null });
+    const r0 = (report[key] ||= { query: t.query, sort: t.sort, pages: 0, found: 0, withDemand: 0, error: null });
     requests++;
     try {
       const r = await client.search(t.query, { page: t.page, sort: t.sort });
       r0.pages++;
-      r.bibs.forEach((b) => { r0.found++; if ((b.holds ?? 0) >= DISCOVERY.minHoldsToAdmit) r0.withHolds++; add(b, `search:${t.query}`); });
+      r.bibs.forEach((b) => { r0.found++; if (demand(b) >= DISCOVERY.minDemandToAdmit) r0.withDemand++; add(b, `search:${t.query}`); });
       if (t.page >= r.pages) exhausted.add(key);
     } catch (e) {
       r0.error = e.message;
@@ -84,7 +99,7 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
     if (client.blocked) break;
     try {
       const r = await client.search(q, { searchType: 'keyword', limit: 3 });
-      r.bibs.slice(0, 1).forEach((b) => add({ ...b, holds: b.holds ?? Infinity }, 'seed'));
+      r.bibs.slice(0, 1).forEach((b) => add({ ...b, seed: true }, 'seed'));
     } catch (e) { log(`seed "${q}" failed: ${e.message}`); }
   }
 
@@ -111,8 +126,8 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
   const inPool = new Set(Object.values(pool.titles).map(workKey));
   const fresh = [...candidates.values()]
     .filter((b) => !pool.titles[b.id] && !inPool.has(workKey(b)))
-    .filter((b) => b.holds == null || b.holds >= DISCOVERY.minHoldsToAdmit)
-    .sort((a, b) => (b.holds ?? 0) - (a.holds ?? 0));
+    .filter((b) => b.seed || demand(b) >= DISCOVERY.minDemandToAdmit)
+    .sort((a, b) => (b.seed ? Infinity : demand(b)) - (a.seed ? Infinity : demand(a)));
 
   pool.admissions = pool.admissions.filter((t) => t > now - 7 * DAY);
   const size = Object.keys(pool.titles).length;
@@ -140,18 +155,18 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
   }
   store.writePool(pool);
   const state = store.readState();
-  const holdsList = [...candidates.values()].map((b) => b.holds ?? 0);
+  const demandList = [...candidates.values()].map(demand);
   state.discoveryCursor = cursor;
   if (wrapped) state.lastFullSweepAt = now;
   state.lastDiscovery = {
     at: now, requests, minutes: +((Date.now() - started) / 60000).toFixed(1),
     sweepProgress: `${cursor}/${tasks.length} pages`, refusals: client.refusals,
     candidates: candidates.size,
-    withHolds: holdsList.filter((h) => h >= DISCOVERY.minHoldsToAdmit).length,
+    withDemand: demandList.filter((d) => d >= DISCOVERY.minDemandToAdmit).length,
     admitted: admitted.length, searches: Object.values(report),
   };
   store.writeState(state);
-  log(`discovery: ${requests} searches, ${candidates.size} titles seen, ${state.lastDiscovery.withHolds} with ${DISCOVERY.minHoldsToAdmit}+ holds, ${admitted.length} admitted, pool now ${Object.keys(pool.titles).length}`);
+  log(`discovery: ${requests} searches, ${candidates.size} titles seen, ${state.lastDiscovery.withDemand} with demand ${DISCOVERY.minDemandToAdmit}+, ${admitted.length} admitted, pool now ${Object.keys(pool.titles).length}`);
   return { admitted, poolSize: Object.keys(pool.titles).length };
 }
 

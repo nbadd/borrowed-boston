@@ -138,3 +138,10 @@ test('refusals pause, retry once, then stop the run without marking titles faile
   const state = store.readState();
   assert.equal(Object.keys(state.scans).length, 5, 'unscanned titles stay due for the next run');
 });
+
+test('demand counts holds plus copies out, not copies on order', async () => {
+  const { demand } = await import('../src/catalog.js');
+  assert.equal(demand({ holds: 2, totalCopies: 20, availableCopies: 4, onOrderCopies: 6 }), 12);
+  assert.equal(demand({ holds: 161, totalCopies: 178, availableCopies: 6, onOrderCopies: 0 }), 333);
+  assert.equal(demand({ holds: null }), 0);
+});

@@ -85,6 +85,7 @@ export function parseBib(bib) {
     holds: firstNumber(bib, FIELD_PATHS.holds),
     totalCopies: firstNumber(bib, ['availability.totalCopies']),
     availableCopies: firstNumber(bib, ['availability.availableCopies']),
+    onOrderCopies: firstNumber(bib, ['availability.onOrderCopies']) ?? 0,
   };
 }
 
@@ -136,6 +137,14 @@ export function parseSearch(json) {
     bibs: ids.map((id) => bibs[id] && parseBib({ id, ...bibs[id] })).filter(Boolean),
     pages: get(json, 'catalogSearch.pagination.pages') || 1,
   };
+}
+
+// Demand visible in a search result: holds plus copies checked out (or
+// otherwise off the shelf), not counting copies still on order. Lets a book
+// that's out everywhere qualify even when few people are waiting for it.
+export function demand(b) {
+  const out = b.totalCopies == null ? 0 : Math.max(0, b.totalCopies - (b.availableCopies ?? 0) - (b.onOrderCopies ?? 0));
+  return (b.holds ?? 0) + out;
 }
 
 export function isAdultBook(b) {

@@ -39,8 +39,6 @@ function ago(ms) {
 const branchName = (code) => D.branchNames[code] || code;
 
 function home() {
-  const t = D.totals;
-  const outPct = t.copies ? Math.round((t.out / t.copies) * 100) : 0;
   const popular = D.popular.length ? `<table>
     <tr><th class="n">#</th><th></th><th>Title</th><th class="hide-sm">Author</th><th class="n">On shelf</th><th class="n">Holds</th></tr>
     ${D.popular.map((s, i) => `<tr><td class="n">${i + 1}</td><td class="c">${cover(D.books[s.id])}</td><td>${title(s.id)}${tags(D.books[s.id])}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td>
@@ -51,8 +49,7 @@ function home() {
     <table><tr><th></th><th>Title</th><th class="hide-sm">Author</th><th class="n">Holds</th><th class="n">Copies coming</th></tr>
     ${D.comingSoon.map((s) => `<tr><td class="c">${cover(D.books[s.id])}</td><td>${title(s.id)}${tags(D.books[s.id])}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td><td class="n">${fmt(s.holds)}</td><td class="n">${fmt(s.onOrder)}</td></tr>`).join('')}
     </table>` : '';
-  return `<p>Tracking <b>${fmt(t.titles)}</b> titles. <b>${outPct}%</b> of their ${fmt(t.copies)} copies are checked out${t.onOrder ? `, ${fmt(t.onOrder)} more copies are on order` : ''}, and <b>${fmt(t.holds)}</b> holds are waiting.</p>
-    <h2>Most popular</h2>
+  return `<h2>Most popular</h2>
     <p class="small">Ranked by checkouts seen over the last eight weeks, with copies out now and the holds list adding a little. Click a title to see where its copies are.</p>
     ${popular}${soon}`;
 }
@@ -103,7 +100,7 @@ function branch(code) {
 
 function methodology() {
   return `<h2>How it works</h2>
-  <p>The site reads Boston Public Library's public catalog four times a day. For each tracked title it records the holds count and the status of every lending copy at each location: on the shelf, checked out, on a holdshelf, in transit, or still on order. Nothing about any borrower is collected.</p>
+  <p>The site reads Boston Public Library's public catalog every three hours. For each tracked title it records the holds count and the status of every lending copy at each location: on the shelf, checked out, on a holdshelf, in transit, or still on order. Nothing about any borrower is collected.</p>
   <h3>Counting checkouts</h3>
   <p>The catalog doesn't publish checkout counts, so checkouts are observed: when more copies of a title are checked out at a branch than at the previous scan, those copies were just borrowed. A copy returned and borrowed again between two scans is missed, so these counts are a floor. Scans less than a minute or more than three days apart are ignored, and a day counts as covered when it falls between two usable scans.</p>
   <h3>Most popular</h3>
@@ -114,7 +111,7 @@ function methodology() {
   <h3>Neighborhoods</h3>
   <p>Each branch gets its own ranking: ln(1 + B) + 0.25 &times; ln(1 + copies out now), counting only copies that belong to that branch. A neighborhood favorite is a book in the top five at two or more of the area's branches.</p>
   <h3>Which books</h3>
-  <p>Adult physical books only. Every day the site searches the catalog across dozens of genres and subjects, sees a few thousand recent titles, and keeps up to 360 with the most holds (at least 5 to join). A title leaves after a month with fewer than 10 holds, fewer than 10 checkouts and no change on the shelves. Copies at other libraries in the network, such as Malden and Chelsea, aren't counted.</p>
+  <p>Adult physical books only. Candidates come from two places. Every run reads BPL's Lucky Day collection, the extra copies the library buys of the titles it expects the most demand for. And every day the site searches the catalog across dozens of genres and subjects for recently added and published books. From those, it keeps up to 360 with the most demand (holds plus copies checked out, at least 8 to join). A title leaves after a month with fewer than 10 holds, fewer than 10 checkouts and no change on the shelves. Copies at other libraries in the network, such as Malden and Chelsea, aren't counted.</p>
   <h3>Caveats</h3>
   <p>Scores are a ranking, not a count of readers. Books outside the 360 aren't ranked. ${D.provisional ? 'Until four weeks of scans exist, rankings are provisional: checkouts per covered day are scaled up to a 28-day window, and early lists lean on copies out and holds.' : ''}</p>`;
 }
@@ -138,6 +135,7 @@ fetch('data/rankings.json').then((r) => r.json()).then((data) => {
   if (!D.sample && D.lastScanAt && Date.now() - D.lastScanAt > 72 * 3600000) notes.push('The last scan is more than three days old, so these lists may be out of date.');
   $('#notice').innerHTML = notes.map((n) => `<p class="note">${esc(n)}</p>`).join('');
   $('#stamp').textContent = D.sample ? '' : `Last updated ${ago(D.lastScanAt)}.`;
+  $('#count').textContent = `${fmt(D.totals.titles)} titles tracked`;
   render();
 }).catch(() => { $('#view').innerHTML = '<p>The rankings could not be loaded.</p>'; });
 }

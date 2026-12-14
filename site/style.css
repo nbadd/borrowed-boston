@@ -8,7 +8,8 @@ h2 { font-size: 18px; margin: 24px 0 6px; }
 h3 { font-size: 15px; margin: 18px 0 4px; }
 p { margin: 6px 0; }
 hr { border: 0; border-top: 1px solid #999; margin: 14px 0; }
-.tag { margin: 0; }
+.top { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+#count { font-size: 13px; color: #444; }
 .nav { margin: 8px 0 0; }
 .note { background: #ffffcc; border: 1px solid #cccc66; padding: 4px 8px; margin: 8px 0 0; font-size: 14px; }
 .small, .foot { font-size: 13px; color: #444; }

@@ -2,8 +2,8 @@ name: Update rankings and deploy
 
 on:
   schedule:
-    # Four scans a day (UTC). More frequent scans catch more checkouts.
-    - cron: '17 2,8,14,20 * * *'
+    # Every 3 hours. More frequent scans catch more checkouts.
+    - cron: '17 */3 * * *'
   push:
     branches: [main]
   workflow_dispatch:
@@ -20,7 +20,7 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-node@v5
