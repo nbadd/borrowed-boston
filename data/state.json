@@ -9,43 +9,43 @@
    "ok": true
   },
   "S75C9784221": {
-   "at": 1797237176618,
+   "at": 1797246229699,
    "ok": true
   },
   "S75C9683985": {
-   "at": 1797237179070,
+   "at": 1797246231722,
    "ok": true
   },
   "S75C9784513": {
-   "at": 1797237181028,
+   "at": 1797246233592,
    "ok": true
   },
   "S75C9769386": {
-   "at": 1797237184701,
+   "at": 1797246235676,
    "ok": true
   },
   "S75C9771631": {
-   "at": 1797237186679,
+   "at": 1797246237817,
    "ok": true
   },
   "S75C9786614": {
-   "at": 1797237189694,
+   "at": 1797246239814,
    "ok": true
   },
   "S75C9777207": {
-   "at": 1797237191717,
+   "at": 1797246241724,
    "ok": true
   },
   "S75C9777182": {
-   "at": 1797237194106,
+   "at": 1797246243745,
    "ok": true
   },
   "S75C9711482": {
-   "at": 1797237196893,
+   "at": 1797246245713,
    "ok": true
   },
   "S75C9763804": {
-   "at": 1797237205871,
+   "at": 1797246247600,
    "ok": true
   },
   "S75C9716682": {
@@ -2117,56 +2117,53 @@
   }
  },
  "lastDiscoveryAt": 1797206932845,
- "lastScanAt": 1797244617576,
+ "lastScanAt": 1797246227865,
  "lastDiscovery": {
-  "at": 1797244196953,
-  "requests": 145,
+  "at": 1797245806915,
+  "requests": 144,
   "minutes": 7,
-  "sweepProgress": "317/666 pages",
+  "sweepProgress": "447/666 pages",
   "refusals": 1,
-  "candidates": 3006,
-  "withDemand": 352,
-  "admitted": 2,
-  "relegated": 2,
-  "relegatedExamples": [
-   "Baby Queen (9) → Half His Age (26)",
-   "27 Stars: A Women's Murder Club Thriller (9) → Victorious (19)"
-  ],
+  "candidates": 2875,
+  "withDemand": 343,
+  "admitted": 0,
+  "relegated": 0,
+  "relegatedExamples": [],
   "searches": [
    {
     "query": "callnumber:\"LUCKY DAY\"",
     "sort": "relevance",
     "pages": 26,
     "found": 639,
-    "withDemand": 281,
+    "withDemand": 279,
     "error": null
    },
    {
-    "query": "science fiction",
+    "query": "nonfiction",
     "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 25,
+    "pages": 4,
+    "found": 100,
+    "withDemand": 0,
     "error": null
    },
    {
-    "query": "science fiction",
+    "query": "nonfiction",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
-    "withDemand": 8,
+    "withDemand": 9,
     "error": null
    },
    {
-    "query": "horror",
+    "query": "memoir",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 30,
+    "withDemand": 24,
     "error": null
    },
    {
-    "query": "horror",
+    "query": "memoir",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
@@ -2174,31 +2171,79 @@
     "error": null
    },
    {
-    "query": "humor",
+    "query": "biography",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 9,
+    "withDemand": 13,
     "error": null
    },
    {
-    "query": "humor",
+    "query": "biography",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
-    "withDemand": 9,
+    "withDemand": 10,
     "error": null
    },
    {
-    "query": "short stories",
+    "query": "history",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 11,
+    "withDemand": 10,
     "error": null
    },
    {
-    "query": "short stories",
+    "query": "history",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 7,
+    "error": null
+   },
+   {
+    "query": "politics",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 5,
+    "error": null
+   },
+   {
+    "query": "politics",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 5,
+    "error": null
+   },
+   {
+    "query": "current events",
+    "sort": "newly_acquired",
+    "pages": 3,
+    "found": 71,
+    "withDemand": 0,
+    "error": null
+   },
+   {
+    "query": "current events",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 71,
+    "withDemand": 0,
+    "error": null
+   },
+   {
+    "query": "true crime",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 8,
+    "error": null
+   },
+   {
+    "query": "true crime",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
@@ -2206,64 +2251,22 @@
     "error": null
    },
    {
-    "query": "graphic novels",
+    "query": "science",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 0,
-    "error": null
-   },
-   {
-    "query": "graphic novels",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "poetry",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 2,
-    "error": null
-   },
-   {
-    "query": "poetry",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 1,
-    "error": null
-   },
-   {
-    "query": "nonfiction",
-    "sort": "newly_acquired",
-    "pages": 11,
-    "found": 275,
-    "withDemand": 10,
+    "withDemand": 6,
     "error": null
    }
   ]
  },
  "otherStatuses": {
-  "On-Order / ON_ORDER": 19,
-  "In-Process / UNAVAILABLE": 13
+  "On-Order / ON_ORDER": 491
  },
  "unmatchedBranches": [
   "Chelsea Public Library",
-  "Fisher College Library",
-  "Malden Public Library",
-  "BPS- Fenway High School",
-  "BPS- Boston Latin School",
-  "BPS- Boston Latin Academy",
-  "BPS- Ruth Batson Academy",
-  "BPS- Boston Green Academy",
-  "BPS- Boston Arts Academy",
-  "BPS- TechBoston Academy",
-  "BPS- Quincy Upper School"
+  "Malden Public Library"
  ],
- "discoveryCursor": 317,
+ "discoveryCursor": 447,
  "lastFullSweepAt": 1797241395520
 }
