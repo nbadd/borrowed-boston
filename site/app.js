@@ -45,12 +45,11 @@ function home() {
       <td class="n">${fmt(s.available)} of ${fmt(s.total)}</td><td class="n">${fmt(s.holds)}</td></tr>`).join('')}
     </table>` : '<p>Nothing to rank yet.</p>';
   const soon = (D.comingSoon || []).length ? `<h2>Most requested, not out yet</h2>
-    <p class="small">Copies are still on order or being processed, and holds are already lining up.</p>
     <table><tr><th></th><th>Title</th><th class="hide-sm">Author</th><th class="n">Holds</th><th class="n">Copies coming</th></tr>
     ${D.comingSoon.map((s) => `<tr><td class="c">${cover(D.books[s.id])}</td><td>${title(s.id)}${tags(D.books[s.id])}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td><td class="n">${fmt(s.holds)}</td><td class="n">${fmt(s.onOrder)}</td></tr>`).join('')}
     </table>` : '';
   return `<h2>Most popular</h2>
-    <p class="small">Ranked by checkouts seen over the last eight weeks, with copies out now and the holds list adding a little. Click a title to see where its copies are.</p>
+    <p class="small">Ranked by checkouts seen over the last eight weeks, with copies out now and the holds list adding a little.</p>
     ${popular}${soon}`;
 }
 
@@ -120,7 +119,7 @@ function render() {
   const h = location.hash.slice(1);
   $('#view').innerHTML = h.startsWith('book-') ? book(h.slice(5))
     : h.startsWith('branch-') ? branch(h.slice(7))
-    : (h === 'neighborhoods' ? neighborhoods : h === 'methodology' ? methodology : home)();
+    : (h === 'neighborhoods' ? neighborhoods : home)(); // methodology() is kept for later but not linked
   window.scrollTo(0, 0);
 }
 window.addEventListener('hashchange', render);
