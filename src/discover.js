@@ -1,0 +1,149 @@
+// Builds and maintains the pool of titles that get scanned.
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { DISCOVERY, POOL } from './config.js';
+import { isAdultBook } from './catalog.js';
+
+const DAY = 86400000;
+
+export function workKey(b) {
+  if (b.groupKey) return b.groupKey;
+  const n = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
+  return `${n(b.title)}|${n(String(b.author).split(',')[0])}`;
+}
+
+async function nytIsbns(fetchImpl, key) {
+  const isbns = new Set();
+  for (const list of DISCOVERY.nytLists) {
+    try {
+      const res = await fetchImpl(`https://api.nytimes.com/svc/books/v3/lists/current/${list}.json?api-key=${key}`);
+      if (!res.ok) continue;
+      const j = await res.json();
+      for (const b of j.results?.books || []) if (b.primary_isbn13) isbns.add(b.primary_isbn13);
+      await new Promise((r) => setTimeout(r, 12000)); // NYT allows ~5 requests a minute
+    } catch { /* seeds are optional */ }
+  }
+  return [...isbns];
+}
+
+function readWatchlist(root) {
+  const f = path.join(root, 'watchlist.txt');
+  if (!fs.existsSync(f)) return [];
+  return fs.readFileSync(f, 'utf8').split('\n').map((l) => l.replace(/#.*/, '').trim()).filter(Boolean);
+}
+
+export async function discover({ client, store, now = Date.now(), fetchImpl = globalThis.fetch, nytKey = process.env.NYT_API_KEY, log = console.log } = {}) {
+  const pool = store.readPool();
+  const candidates = new Map();
+  const add = (b, source) => {
+    if (!b || !b.id || !isAdultBook(b)) return;
+    if (!candidates.has(b.id)) candidates.set(b.id, { ...b, source });
+  };
+
+  // One flat list of search pages; each run picks up at the saved cursor.
+  const tasks = DISCOVERY.searches.flatMap((q) => Array.from({ length: q.pages }, (_, i) => ({ ...q, page: i + 1 })));
+  const state0 = store.readState();
+  let cursor = (state0.discoveryCursor || 0) % tasks.length;
+  const started = Date.now();
+  const exhausted = new Set();
+  const report = {};
+  let requests = 0, wrapped = false;
+  for (let n = 0; n < tasks.length; n++) {
+    if (Date.now() - started > DISCOVERY.timeBudgetMs || client.blocked) break;
+    const t = tasks[cursor];
+    cursor = (cursor + 1) % tasks.length;
+    if (cursor === 0) wrapped = true;
+    const key = `${t.query}|${t.sort}`;
+    if (exhausted.has(key)) continue;
+    const r0 = (report[key] ||= { query: t.query, sort: t.sort, pages: 0, found: 0, withHolds: 0, error: null });
+    requests++;
+    try {
+      const r = await client.search(t.query, { page: t.page, sort: t.sort });
+      r0.pages++;
+      r.bibs.forEach((b) => { r0.found++; if ((b.holds ?? 0) >= DISCOVERY.minHoldsToAdmit) r0.withHolds++; add(b, `search:${t.query}`); });
+      if (t.page >= r.pages) exhausted.add(key);
+    } catch (e) {
+      r0.error = e.message;
+      exhausted.add(key);
+      log(`search "${t.query}" (${t.sort}) p${t.page} failed: ${e.message}`);
+    }
+  }
+  if (client.blocked) log('discovery: the catalog started refusing requests, so this run stopped early; the next run continues from here');
+
+  const seeds = [...readWatchlist(store.root)];
+  if (nytKey) seeds.push(...(await nytIsbns(fetchImpl, nytKey)));
+  for (const q of seeds) {
+    if (client.blocked) break;
+    try {
+      const r = await client.search(q, { searchType: 'keyword', limit: 3 });
+      r.bibs.slice(0, 1).forEach((b) => add({ ...b, holds: b.holds ?? Infinity }, 'seed'));
+    } catch (e) { log(`seed "${q}" failed: ${e.message}`); }
+  }
+
+  // Mark rediscovered titles so they aren't retired.
+  for (const id of candidates.keys()) if (pool.titles[id]) pool.titles[id].lastDiscoveredAt = now;
+
+  const inPool = new Set(Object.values(pool.titles).map(workKey));
+  const fresh = [...candidates.values()]
+    .filter((b) => !pool.titles[b.id] && !inPool.has(workKey(b)))
+    .filter((b) => b.holds == null || b.holds >= DISCOVERY.minHoldsToAdmit)
+    .sort((a, b) => (b.holds ?? 0) - (a.holds ?? 0));
+
+  pool.admissions = pool.admissions.filter((t) => t > now - 7 * DAY);
+  const size = Object.keys(pool.titles).length;
+  const today = pool.admissions.filter((t) => t > now - DAY).length;
+  const bootstrap = size < POOL.bootstrapBelow;
+  const room = Math.max(0, Math.min(
+    POOL.cap - size,
+    (bootstrap ? POOL.bootstrapPerDay : POOL.perDay) - today,
+    bootstrap ? Infinity : POOL.perWeek - pool.admissions.length,
+  ));
+
+  const admitted = [];
+  for (const b of fresh) {
+    if (admitted.length >= room) break;
+    const k = workKey(b);
+    if (inPool.has(k)) continue;
+    inPool.add(k);
+    pool.titles[b.id] = {
+      id: b.id, title: b.title, subtitle: b.subtitle, author: b.author, isbn: b.isbn, year: b.year, groupKey: b.groupKey, cover: b.cover,
+      source: b.source, admittedAt: now, lastDiscoveredAt: now,
+    };
+    pool.admissions.push(now);
+    admitted.push(b.title);
+  }
+  store.writePool(pool);
+  const state = store.readState();
+  const holdsList = [...candidates.values()].map((b) => b.holds ?? 0);
+  state.discoveryCursor = cursor;
+  if (wrapped) state.lastFullSweepAt = now;
+  state.lastDiscovery = {
+    at: now, requests, minutes: +((Date.now() - started) / 60000).toFixed(1),
+    sweepProgress: `${cursor}/${tasks.length} pages`, refusals: client.refusals,
+    candidates: candidates.size,
+    withHolds: holdsList.filter((h) => h >= DISCOVERY.minHoldsToAdmit).length,
+    admitted: admitted.length, searches: Object.values(report),
+  };
+  store.writeState(state);
+  log(`discovery: ${requests} searches, ${candidates.size} titles seen, ${state.lastDiscovery.withHolds} with ${DISCOVERY.minHoldsToAdmit}+ holds, ${admitted.length} admitted, pool now ${Object.keys(pool.titles).length}`);
+  return { admitted, poolSize: Object.keys(pool.titles).length };
+}
+
+// Called by the score step with per-title stats from the last 28 days.
+export function retire(pool, stats, now) {
+  const { maxHolds, maxLoans, coveredDays, quietDays } = POOL.retire;
+  const retired = [];
+  for (const t of Object.values(pool.titles)) {
+    const s = stats[t.id];
+    if (!s) continue;
+    if (now - t.admittedAt < POOL.protectedDays * DAY) continue;
+    if (now - (t.lastDiscoveredAt || 0) < quietDays * DAY) continue;
+    if (now - (s.lastAvailabilityChange || 0) < quietDays * DAY) continue;
+    if (s.covered28 >= coveredDays && (s.holds ?? 0) < maxHolds && s.borrows28 < maxLoans) {
+      delete pool.titles[t.id];
+      retired.push(t.title);
+    }
+  }
+  return retired;
+}

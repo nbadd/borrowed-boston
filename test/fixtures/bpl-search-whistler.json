@@ -1,0 +1,456 @@
+{
+"catalogSearch": {
+"suppress": false,
+"custom_edit": false,
+"locked": false,
+"searchType": "keyword",
+"query": "whistler ann patchett",
+"pagination": {
+"count": 1,
+"limit": 25,
+"page": 1,
+"pages": 1,
+"pageForSolr": 0
+},
+"broadenedSearchType": null,
+"broadened": false,
+"broadenedSearchCount": 0,
+"didYouMeanResultCount": 0,
+"didYouMeanQuerySuggestion": null,
+"sortBys": [
+{
+"id": "relevancy",
+"applied": true
+},
+{
+"id": "newly_acquired",
+"applied": false
+},
+{
+"id": "title",
+"applied": false
+},
+{
+"id": "author",
+"applied": false
+},
+{
+"id": "published_date",
+"applied": false
+},
+{
+"id": "ugc_rating",
+"applied": false
+}
+],
+"fields": [
+{
+"id": "FORMAT",
+"hasMore": false,
+"fieldFilters": [
+{
+"value": "EAUDIOBOOK",
+"groupIds": [
+"AUDIOBOOKS_SPOKEN_WORD"
+],
+"label": "",
+"count": 2,
+"applied": false
+},
+{
+"value": "BK",
+"groupIds": [
+"BOOKS"
+],
+"label": "",
+"count": 1,
+"applied": true
+},
+{
+"value": "BOOK_CD",
+"groupIds": [
+"AUDIOBOOKS_SPOKEN_WORD"
+],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "EBOOK",
+"groupIds": [
+"BOOKS"
+],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "LPRINT",
+"groupIds": [
+"BOOKS",
+"ACCESSIBLE_FORMATS"
+],
+"label": "",
+"count": 1,
+"applied": false
+}
+]
+},
+{
+"id": "TOPIC_HEADINGS",
+"hasMore": false,
+"fieldFilters": [
+{
+"value": "Father-daughter relationship",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "Fathers and daughters",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "FictionLiterary",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "Interpersonal relations",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "Stepfamilies",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "Stepfathers",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "Teachers",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "Traffic accidents",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+}
+]
+},
+{
+"id": "GENRE_HEADINGS",
+"hasMore": false,
+"fieldFilters": [
+{
+"value": "Fiction",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "Novels",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+}
+]
+},
+{
+"id": "TAG_GENRE",
+"hasMore": false,
+"fieldFilters": [
+{
+"value": "fiction",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "hdl favorites",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "literary",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "literary fiction",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+},
+{
+"value": "ncl nyt best",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": false
+}
+]
+},
+{
+"id": "AUDIENCE",
+"hasMore": false,
+"fieldFilters": [
+{
+"value": "adult",
+"groupIds": [],
+"label": "",
+"count": 1,
+"applied": true
+}
+]
+},
+{
+"id": "STATUS",
+"hasMore": false,
+"fieldFilters": [
+{
+"value": "_physical_",
+"groupIds": [],
+"label": "_physical_",
+"count": 1,
+"applied": false
+},
+{
+"value": "3",
+"groupIds": [],
+"label": "BPL - Central",
+"count": 1,
+"applied": false
+},
+{
+"value": "24",
+"groupIds": [],
+"label": "BPL- Fields Corner",
+"count": 1,
+"applied": false
+},
+{
+"value": "26",
+"groupIds": [],
+"label": "BPL- Honan-Allston",
+"count": 1,
+"applied": false
+},
+{
+"value": "27",
+"groupIds": [],
+"label": "BPL- Hyde Park",
+"count": 1,
+"applied": false
+},
+{
+"value": "34",
+"groupIds": [],
+"label": "BPL- Parker Hill",
+"count": 1,
+"applied": false
+}
+]
+}
+],
+"results": [
+{
+"representative": "S75C9634569",
+"manifestations": [
+"S75C9634569"
+]
+}
+],
+"scope": "MBLN_NEW"
+},
+"entities": {
+"bibs": {
+"S75C9634569": {
+"id": "S75C9634569",
+"sourceLibId": 75,
+"briefInfo": {
+"metadataId": "S75C9634569",
+"title": "Whistler",
+"subtitle": "A Novel",
+"format": "BK",
+"superFormats": [
+"BOOKS",
+"MODERN_FORMATS"
+],
+"consumptionFormat": "READ",
+"callNumber": "FICTION PATCHETT A",
+"description": "\"When Daphne Fuller and her husband Jonathan visit the Metropolitan Museum of Art, they notice an older, white-haired gentleman following them. The man turns out to be Eddie Triplett, her former stepfather, who had been married to her mother for a little more than year when Daphne was nine. Now fifty-three, Daphne hasn't seen Eddie for many years, not since the fateful event that changed the direction of both their lives. Meeting again, time falls away; while their relationship was brief, it had a profound impact on them both, and now that they are reunited, they have no intention of ever being separated again.\"--Provided by publisher.",
+"genreForm": [
+"Novels",
+"Fiction"
+],
+"subjectHeadings": [
+"Fathers and daughters Fiction",
+"Interpersonal relations Fiction",
+"Stepfathers Fiction",
+"Teachers Fiction",
+"Traffic accidents Fiction",
+"Father-daughter relationship Fiction",
+"Fiction/Literary",
+"Interpersonal relations Fiction",
+"Stepfamilies Fiction",
+"Teachers Fiction",
+"Traffic accidents Fiction"
+],
+"authors": [
+"Patchett, Ann"
+],
+"publicationDate": "2026",
+"jacket": {
+"type": "SYNDETICS",
+"small": "https://secure.syndetics.com/index.aspx?isbn=9780063511637/SC.GIF&client=notsobplp&type=xw12&oclc=",
+"medium": "https://secure.syndetics.com/index.aspx?isbn=9780063511637/MC.GIF&client=notsobplp&type=xw12&oclc=",
+"large": "https://secure.syndetics.com/index.aspx?isbn=9780063511637/LC.JPG&client=notsobplp&type=xw12&oclc=",
+"local_url": null
+},
+"isbns": [
+"9780063511637"
+],
+"primaryLanguage": "eng",
+"series": [],
+"edition": null,
+"multiscriptTitle": null,
+"multiscriptAuthor": null,
+"contentType": "FICTION",
+"audiences": [
+"ADULT"
+],
+"compositeSubjectHeadings": [
+"Fathers and Daughters -- Fiction",
+"Interpersonal Relations -- Fiction",
+"Stepfathers -- Fiction",
+"Teachers -- Fiction",
+"Traffic Accidents -- Fiction",
+"Father-daughter Relationship -- Fiction",
+"Fiction/Literary",
+"Interpersonal Relations -- Fiction",
+"Stepfamilies -- Fiction",
+"Teachers -- Fiction",
+"Traffic Accidents -- Fiction",
+"Novels"
+],
+"groupKey": "whistler\ufffdpatchett_ann\ufffdtext_eng",
+"id": "S75C9634569",
+"rating": {
+"averageRating": 85,
+"totalCount": 1274
+}
+},
+"policy": {
+"materialType": "PHYSICAL",
+"provider": "ILS",
+"holdable": true,
+"itemLevelHoldableItems": false,
+"materialPolicy": {
+"supportsBatchVolumeHolds": false,
+"itemLevelHoldsPredetermined": true,
+"requiresDuration": false,
+"requiresEmailDuringHold": false,
+"requiresFormatDuringHold": false,
+"requiresFormatDuringCheckout": false,
+"supportsDownload": false,
+"supportsFastAvailability": false,
+"supportsReadNow": false,
+"showFormatDuringHold": false,
+"showFormatDuringCheckout": false,
+"supportsSuspendHold": false,
+"supportsSuspendHoldStartDateEdit": false,
+"supportsSuspendHoldEndDateEdit": true,
+"showQuickstartLink": false,
+"supportsBorrowingHistory": true,
+"borrowingHistorySupportsReturnedDates": false,
+"maintainsBorrowingHistoryOnDisable": false,
+"supportsCancelledExpiredHolds": true,
+"helpUrl": null,
+"quickStartUrl": null,
+"externalAPI": false,
+"healthy": true
+}
+},
+"availability": {
+"metadataId": "S75C9634569",
+"bibType": "PHYSICAL",
+"availabilityLocationType": "OTHER",
+"status": "AVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"heldCopies": 161,
+"availableCopies": 6,
+"totalCopies": 178,
+"onOrderCopies": 0,
+"volumesCount": 0,
+"localisedStatus": "AVAILABLE_IN_BRANCH",
+"singleBranch": false,
+"eresourceUrl": null,
+"eresourceDescription": null,
+"statusType": "AVAILABLE"
+}
+}
+},
+"sites": {
+"MA-BOSTON-BRANCH": {
+"siteId": "MA-BOSTON-BRANCH",
+"type": "CORE",
+"libraryId": 75,
+"shortName": "BPL",
+"longName": "Boston Public Library",
+"logo": "/images/MA-BOSTON-BRANCH/logo.png",
+"domain": "bpl",
+"subdomain": "bpl",
+"defaultScopeId": "MBLN_NEW",
+"scopes": [
+{
+"scopeName": "MBLN Libraries",
+"scopeId": "all",
+"parentScopeId": null
+},
+{
+"scopeName": "Boston Public Schools",
+"scopeId": "BPS",
+"parentScopeId": "all"
+},
+{
+"scopeName": "Metro Boston Library Network New",
+"scopeId": "MBLN_NEW",
+"parentScopeId": "BPS"
+}
+]
+}
+},
+"shelves": {}
+},
+"rssURL": "https://gateway.bibliocommons.com/v2/libraries/bpl/rss/search?query=whistler+ann+patchett&searchType=smart&f_FORMAT=BK&f_AUDIENCE=adult&limit=5"
+}

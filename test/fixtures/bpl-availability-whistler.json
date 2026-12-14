@@ -1,0 +1,3230 @@
+{
+"entities": {
+"availabilities": {
+"S75C9634569": {
+"metadataId": "S75C9634569",
+"bibType": "PHYSICAL",
+"availabilityLocationType": "OTHER",
+"status": "AVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"heldCopies": 161,
+"availableCopies": 5,
+"totalCopies": 178,
+"onOrderCopies": 0,
+"volumesCount": 0,
+"localisedStatus": "AVAILABLE_IN_BRANCH",
+"eresourceDescription": null,
+"eresourceUrl": null,
+"singleBranch": false,
+"statusType": "AVAILABLE"
+}
+},
+"bibItems": {
+"9634569|39999113186751||89": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186751||89",
+"branch": {
+"name": "BPL- Fields Corner",
+"code": "24"
+},
+"availability": {
+"status": "AVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "In",
+"group": "AVAILABLE_ITEMS",
+"statusType": "AVAILABLE"
+},
+"branchName": "BPL- Fields Corner"
+},
+"9634569|39999112731508||91": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731508||91",
+"branch": {
+"name": "BPL- Fields Corner",
+"code": "24"
+},
+"availability": {
+"status": "AVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "In",
+"group": "AVAILABLE_ITEMS",
+"statusType": "AVAILABLE"
+},
+"branchName": "BPL- Fields Corner"
+},
+"9634569|39999112731557||103": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731557||103",
+"branch": {
+"name": "BPL- Honan-Allston",
+"code": "26"
+},
+"availability": {
+"status": "AVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "In",
+"group": "AVAILABLE_ITEMS",
+"statusType": "AVAILABLE"
+},
+"branchName": "BPL- Honan-Allston"
+},
+"9634569|39999113186793||110": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186793||110",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "AVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "In",
+"group": "AVAILABLE_ITEMS",
+"statusType": "AVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999112731607||141": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731607||141",
+"branch": {
+"name": "BPL- Parker Hill",
+"code": "34"
+},
+"availability": {
+"status": "AVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "In",
+"group": "AVAILABLE_ITEMS",
+"statusType": "AVAILABLE"
+},
+"branchName": "BPL- Parker Hill"
+},
+"9634569|39999112720121||1": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720121||1",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112720139||2": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720139||2",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112720147||3": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720147||3",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112720154||4": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720154||4",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112720162||5": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720162||5",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777873||6": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777873||6",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777881||7": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777881||7",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777899||8": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777899||8",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777907||9": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777907||9",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777915||10": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777915||10",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777923||11": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777923||11",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777931||12": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777931||12",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777949||13": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777949||13",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777956||14": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777956||14",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777964||15": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777964||15",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112719685||16": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719685||16",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112719693||17": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719693||17",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112719701||18": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719701||18",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999101188801||19": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999101188801||19",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999101188793||20": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999101188793||20",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999101188710||21": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999101188710||21",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999101188728||22": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999101188728||22",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112872534||23": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112872534||23",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112872542||24": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112872542||24",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112872559||25": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112872559||25",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112731441||26": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731441||26",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112731458||27": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731458||27",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112731466||28": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731466||28",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112731474||29": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731474||29",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112731482||30": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731482||30",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112731490||31": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731490||31",
+"branch": {
+"name": "BPL - Central",
+"code": "3"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL - Central"
+},
+"9634569|39999112777972||32": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777972||32",
+"branch": {
+"name": "BPL- Adams Street",
+"code": "13"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Adams Street"
+},
+"9634569|39999112777980||33": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777980||33",
+"branch": {
+"name": "BPL- Adams Street",
+"code": "13"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Adams Street"
+},
+"9634569|39999112777998||34": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112777998||34",
+"branch": {
+"name": "BPL- Adams Street",
+"code": "13"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Adams Street"
+},
+"9634569|39999112720170||35": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720170||35",
+"branch": {
+"name": "BPL- Adams Street",
+"code": "13"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Adams Street"
+},
+"9634569|39999112720188||36": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720188||36",
+"branch": {
+"name": "BPL- Adams Street",
+"code": "13"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Adams Street"
+},
+"9634569|39999112731516||37": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731516||37",
+"branch": {
+"name": "BPL- Adams Street",
+"code": "13"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Adams Street"
+},
+"9634569|39999112778004||38": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778004||38",
+"branch": {
+"name": "BPL- Brighton",
+"code": "15"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Brighton"
+},
+"9634569|39999112778012||39": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778012||39",
+"branch": {
+"name": "BPL- Brighton",
+"code": "15"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Brighton"
+},
+"9634569|39999112778020||40": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778020||40",
+"branch": {
+"name": "BPL- Brighton",
+"code": "15"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Brighton"
+},
+"9634569|39999112720196||41": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720196||41",
+"branch": {
+"name": "BPL- Brighton",
+"code": "15"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Brighton"
+},
+"9634569|39999112720204||42": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720204||42",
+"branch": {
+"name": "BPL- Brighton",
+"code": "15"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Brighton"
+},
+"9634569|39999113186827||43": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186827||43",
+"branch": {
+"name": "BPL- Brighton",
+"code": "15"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Brighton"
+},
+"9634569|39999112778061||44": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778061||44",
+"branch": {
+"name": "BPL- Charlestown",
+"code": "16"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Charlestown"
+},
+"9634569|39999112778079||45": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778079||45",
+"branch": {
+"name": "BPL- Charlestown",
+"code": "16"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Charlestown"
+},
+"9634569|39999112720238||46": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720238||46",
+"branch": {
+"name": "BPL- Charlestown",
+"code": "16"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Charlestown"
+},
+"9634569|39999112720246||47": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720246||47",
+"branch": {
+"name": "BPL- Charlestown",
+"code": "16"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Charlestown"
+},
+"9634569|39999112731524||48": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731524||48",
+"branch": {
+"name": "BPL- Charlestown",
+"code": "16"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Charlestown"
+},
+"9634569|39999112720279||49": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720279||49",
+"branch": {
+"name": "BPL- Chinatown",
+"code": "83"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Chinatown"
+},
+"9634569|39999112720287||50": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720287||50",
+"branch": {
+"name": "BPL- Chinatown",
+"code": "83"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Chinatown"
+},
+"9634569|39999112778103||51": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778103||51",
+"branch": {
+"name": "BPL- Chinatown",
+"code": "83"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Chinatown"
+},
+"9634569|39999112778111||52": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778111||52",
+"branch": {
+"name": "BPL- Chinatown",
+"code": "83"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Chinatown"
+},
+"9634569|39999113186785||53": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186785||53",
+"branch": {
+"name": "BPL- Chinatown",
+"code": "83"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Chinatown"
+},
+"9634569|39999112720212||54": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720212||54",
+"branch": {
+"name": "BPL- Codman Square",
+"code": "17"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Codman Square"
+},
+"9634569|39999112720220||55": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720220||55",
+"branch": {
+"name": "BPL- Codman Square",
+"code": "17"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Codman Square"
+},
+"9634569|39999112778038||56": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778038||56",
+"branch": {
+"name": "BPL- Codman Square",
+"code": "17"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Codman Square"
+},
+"9634569|39999112778046||57": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778046||57",
+"branch": {
+"name": "BPL- Codman Square",
+"code": "17"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Codman Square"
+},
+"9634569|39999112778053||58": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778053||58",
+"branch": {
+"name": "BPL- Codman Square",
+"code": "17"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Codman Square"
+},
+"9634569|39999112720253||59": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720253||59",
+"branch": {
+"name": "BPL- Connolly",
+"code": "18"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Connolly"
+},
+"9634569|39999112720261||60": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720261||60",
+"branch": {
+"name": "BPL- Connolly",
+"code": "18"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Connolly"
+},
+"9634569|39999112778087||61": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778087||61",
+"branch": {
+"name": "BPL- Connolly",
+"code": "18"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Connolly"
+},
+"9634569|39999112778095||62": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778095||62",
+"branch": {
+"name": "BPL- Connolly",
+"code": "18"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Connolly"
+},
+"9634569|39999113186777||63": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186777||63",
+"branch": {
+"name": "BPL- Connolly",
+"code": "18"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Connolly"
+},
+"9634569|39999113186801||64": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186801||64",
+"branch": {
+"name": "BPL- Connolly",
+"code": "18"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Connolly"
+},
+"9634569|39999112720295||71": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720295||71",
+"branch": {
+"name": "BPL- East Boston",
+"code": "21"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- East Boston"
+},
+"9634569|39999112720303||72": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720303||72",
+"branch": {
+"name": "BPL- East Boston",
+"code": "21"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- East Boston"
+},
+"9634569|39999112778129||73": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778129||73",
+"branch": {
+"name": "BPL- East Boston",
+"code": "21"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- East Boston"
+},
+"9634569|39999112778137||74": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778137||74",
+"branch": {
+"name": "BPL- East Boston",
+"code": "21"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- East Boston"
+},
+"9634569|39999112778145||75": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778145||75",
+"branch": {
+"name": "BPL- Egleston Square",
+"code": "22"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Egleston Square"
+},
+"9634569|39999112778152||76": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778152||76",
+"branch": {
+"name": "BPL- Egleston Square",
+"code": "22"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Egleston Square"
+},
+"9634569|39999112720311||77": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720311||77",
+"branch": {
+"name": "BPL- Egleston Square",
+"code": "22"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Egleston Square"
+},
+"9634569|39999112720329||78": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720329||78",
+"branch": {
+"name": "BPL- Egleston Square",
+"code": "22"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Egleston Square"
+},
+"9634569|39999112731532||79": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731532||79",
+"branch": {
+"name": "BPL- Egleston Square",
+"code": "22"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Egleston Square"
+},
+"9634569|39999112720337||80": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720337||80",
+"branch": {
+"name": "BPL- Faneuil",
+"code": "23"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Faneuil"
+},
+"9634569|39999112720345||81": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720345||81",
+"branch": {
+"name": "BPL- Faneuil",
+"code": "23"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Faneuil"
+},
+"9634569|39999112778160||82": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778160||82",
+"branch": {
+"name": "BPL- Faneuil",
+"code": "23"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Faneuil"
+},
+"9634569|39999112778178||83": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778178||83",
+"branch": {
+"name": "BPL- Faneuil",
+"code": "23"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Faneuil"
+},
+"9634569|39999113186769||84": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186769||84",
+"branch": {
+"name": "BPL- Faneuil",
+"code": "23"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Faneuil"
+},
+"9634569|39999112731540||85": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731540||85",
+"branch": {
+"name": "BPL- Faneuil",
+"code": "23"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Faneuil"
+},
+"9634569|39999101188785||86": {
+"collection": "Fiction",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999101188785||86",
+"branch": {
+"name": "BPL- Fields Corner",
+"code": "24"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Fields Corner"
+},
+"9634569|39999114219528||87": {
+"collection": "Fiction",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999114219528||87",
+"branch": {
+"name": "BPL- Fields Corner",
+"code": "24"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Fields Corner"
+},
+"9634569|39999113186736||88": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186736||88",
+"branch": {
+"name": "BPL- Fields Corner",
+"code": "24"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Fields Corner"
+},
+"9634569|39999101188736||90": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999101188736||90",
+"branch": {
+"name": "BPL- Fields Corner",
+"code": "24"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Fields Corner"
+},
+"9634569|39999112720352||92": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720352||92",
+"branch": {
+"name": "BPL- Grove Hall",
+"code": "25"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Grove Hall"
+},
+"9634569|39999112720360||93": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720360||93",
+"branch": {
+"name": "BPL- Grove Hall",
+"code": "25"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Grove Hall"
+},
+"9634569|39999112778186||94": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778186||94",
+"branch": {
+"name": "BPL- Grove Hall",
+"code": "25"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Grove Hall"
+},
+"9634569|39999112778194||95": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778194||95",
+"branch": {
+"name": "BPL- Grove Hall",
+"code": "25"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Grove Hall"
+},
+"9634569|39999112778202||96": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778202||96",
+"branch": {
+"name": "BPL- Grove Hall",
+"code": "25"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Grove Hall"
+},
+"9634569|39999112778210||97": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778210||97",
+"branch": {
+"name": "BPL- Honan-Allston",
+"code": "26"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Honan-Allston"
+},
+"9634569|39999112778228||98": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778228||98",
+"branch": {
+"name": "BPL- Honan-Allston",
+"code": "26"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Honan-Allston"
+},
+"9634569|39999112778236||99": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778236||99",
+"branch": {
+"name": "BPL- Honan-Allston",
+"code": "26"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Honan-Allston"
+},
+"9634569|39999112719719||100": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719719||100",
+"branch": {
+"name": "BPL- Honan-Allston",
+"code": "26"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Honan-Allston"
+},
+"9634569|39999112720378||101": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720378||101",
+"branch": {
+"name": "BPL- Honan-Allston",
+"code": "26"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Honan-Allston"
+},
+"9634569|39999112720386||102": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720386||102",
+"branch": {
+"name": "BPL- Honan-Allston",
+"code": "26"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Honan-Allston"
+},
+"9634569|39999112720394||104": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720394||104",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999112719727||105": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719727||105",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999112778244||106": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778244||106",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999112778251||107": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778251||107",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999112778269||108": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778269||108",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999101188777||109": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999101188777||109",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999112731565||111": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731565||111",
+"branch": {
+"name": "BPL- Hyde Park",
+"code": "27"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Hyde Park"
+},
+"9634569|39999112720410||112": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720410||112",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999112720428||113": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720428||113",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999101188769||114": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999101188769||114",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999112778277||115": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778277||115",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999112778285||116": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778285||116",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999101188744||117": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999101188744||117",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999112872567||118": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112872567||118",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999112731573||119": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731573||119",
+"branch": {
+"name": "BPL- Jamaica Plain",
+"code": "28"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Jamaica Plain"
+},
+"9634569|39999112720436||120": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720436||120",
+"branch": {
+"name": "BPL- Lower Mills",
+"code": "29"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Lower Mills"
+},
+"9634569|39999112720444||121": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720444||121",
+"branch": {
+"name": "BPL- Lower Mills",
+"code": "29"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Lower Mills"
+},
+"9634569|39999112778293||122": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778293||122",
+"branch": {
+"name": "BPL- Lower Mills",
+"code": "29"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Lower Mills"
+},
+"9634569|39999112778301||123": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778301||123",
+"branch": {
+"name": "BPL- Lower Mills",
+"code": "29"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Lower Mills"
+},
+"9634569|39999113186728||124": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186728||124",
+"branch": {
+"name": "BPL- Lower Mills",
+"code": "29"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Lower Mills"
+},
+"9634569|39999112731581||125": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731581||125",
+"branch": {
+"name": "BPL- Lower Mills",
+"code": "29"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Lower Mills"
+},
+"9634569|39999112720451||126": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720451||126",
+"branch": {
+"name": "BPL- Mattapan",
+"code": "30"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Mattapan"
+},
+"9634569|39999112720469||127": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720469||127",
+"branch": {
+"name": "BPL- Mattapan",
+"code": "30"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Mattapan"
+},
+"9634569|39999112778319||128": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778319||128",
+"branch": {
+"name": "BPL- Mattapan",
+"code": "30"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Mattapan"
+},
+"9634569|39999112778327||129": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778327||129",
+"branch": {
+"name": "BPL- Mattapan",
+"code": "30"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Mattapan"
+},
+"9634569|39999112778335||130": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778335||130",
+"branch": {
+"name": "BPL- Mattapan",
+"code": "30"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Mattapan"
+},
+"9634569|39999112719735||131": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719735||131",
+"branch": {
+"name": "BPL- Mattapan",
+"code": "30"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Mattapan"
+},
+"9634569|39999112778343||132": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778343||132",
+"branch": {
+"name": "BPL- North End",
+"code": "31"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- North End"
+},
+"9634569|39999101188751||133": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999101188751||133",
+"branch": {
+"name": "BPL- North End",
+"code": "31"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- North End"
+},
+"9634569|39999112720477||134": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720477||134",
+"branch": {
+"name": "BPL- North End",
+"code": "31"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- North End"
+},
+"9634569|39999112720485||135": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720485||135",
+"branch": {
+"name": "BPL- North End",
+"code": "31"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- North End"
+},
+"9634569|39999112731599||136": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731599||136",
+"branch": {
+"name": "BPL- North End",
+"code": "31"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- North End"
+},
+"9634569|39999112720493||137": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720493||137",
+"branch": {
+"name": "BPL- Parker Hill",
+"code": "34"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Parker Hill"
+},
+"9634569|39999112720501||138": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720501||138",
+"branch": {
+"name": "BPL- Parker Hill",
+"code": "34"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Parker Hill"
+},
+"9634569|39999112778368||139": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778368||139",
+"branch": {
+"name": "BPL- Parker Hill",
+"code": "34"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Parker Hill"
+},
+"9634569|39999112778376||140": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778376||140",
+"branch": {
+"name": "BPL- Parker Hill",
+"code": "34"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Parker Hill"
+},
+"9634569|39999112720519||142": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720519||142",
+"branch": {
+"name": "BPL- Roslindale",
+"code": "35"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Roslindale"
+},
+"9634569|39999112720527||143": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720527||143",
+"branch": {
+"name": "BPL- Roslindale",
+"code": "35"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Roslindale"
+},
+"9634569|39999112778384||144": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778384||144",
+"branch": {
+"name": "BPL- Roslindale",
+"code": "35"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Roslindale"
+},
+"9634569|39999112778392||145": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778392||145",
+"branch": {
+"name": "BPL- Roslindale",
+"code": "35"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Roslindale"
+},
+"9634569|39999112778400||146": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778400||146",
+"branch": {
+"name": "BPL- Roslindale",
+"code": "35"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Roslindale"
+},
+"9634569|39999112719743||65": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719743||65",
+"branch": {
+"name": "BPL- Shaw-Roxbury",
+"code": "19"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Shaw-Roxbury"
+},
+"9634569|39999112778418||66": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778418||66",
+"branch": {
+"name": "BPL- Shaw-Roxbury",
+"code": "19"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Shaw-Roxbury"
+},
+"9634569|39999112778426||67": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778426||67",
+"branch": {
+"name": "BPL- Shaw-Roxbury",
+"code": "19"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Shaw-Roxbury"
+},
+"9634569|39999112778434||68": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778434||68",
+"branch": {
+"name": "BPL- Shaw-Roxbury",
+"code": "19"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Shaw-Roxbury"
+},
+"9634569|39999112720535||69": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720535||69",
+"branch": {
+"name": "BPL- Shaw-Roxbury",
+"code": "19"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Shaw-Roxbury"
+},
+"9634569|39999112720543||70": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720543||70",
+"branch": {
+"name": "BPL- Shaw-Roxbury",
+"code": "19"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Shaw-Roxbury"
+},
+"9634569|39999112778442||147": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778442||147",
+"branch": {
+"name": "BPL- South Boston",
+"code": "36"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- South Boston"
+},
+"9634569|39999112778459||148": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778459||148",
+"branch": {
+"name": "BPL- South Boston",
+"code": "36"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- South Boston"
+},
+"9634569|39999112720550||149": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720550||149",
+"branch": {
+"name": "BPL- South Boston",
+"code": "36"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- South Boston"
+},
+"9634569|39999112720568||150": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720568||150",
+"branch": {
+"name": "BPL- South Boston",
+"code": "36"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- South Boston"
+},
+"9634569|39999113186819||151": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186819||151",
+"branch": {
+"name": "BPL- South Boston",
+"code": "36"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- South Boston"
+},
+"9634569|39999112778467||152": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778467||152",
+"branch": {
+"name": "BPL- Uphams Corner",
+"code": "38"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Uphams Corner"
+},
+"9634569|39999112778475||153": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778475||153",
+"branch": {
+"name": "BPL- Uphams Corner",
+"code": "38"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Uphams Corner"
+},
+"9634569|39999112720576||154": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720576||154",
+"branch": {
+"name": "BPL- Uphams Corner",
+"code": "38"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Uphams Corner"
+},
+"9634569|39999112720584||155": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720584||155",
+"branch": {
+"name": "BPL- Uphams Corner",
+"code": "38"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- Uphams Corner"
+},
+"9634569|39999112720592||156": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720592||156",
+"branch": {
+"name": "BPL- West End",
+"code": "39"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West End"
+},
+"9634569|39999112720600||157": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720600||157",
+"branch": {
+"name": "BPL- West End",
+"code": "39"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West End"
+},
+"9634569|39999112778483||158": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778483||158",
+"branch": {
+"name": "BPL- West End",
+"code": "39"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West End"
+},
+"9634569|39999112778491||159": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778491||159",
+"branch": {
+"name": "BPL- West End",
+"code": "39"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West End"
+},
+"9634569|39999112731615||160": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731615||160",
+"branch": {
+"name": "BPL- West End",
+"code": "39"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West End"
+},
+"9634569|39999112720618||161": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720618||161",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112720626||162": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112720626||162",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112778509||163": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778509||163",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112778517||164": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778517||164",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112778525||165": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778525||165",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112778533||166": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778533||166",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112778541||167": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112778541||167",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112719750||168": {
+"collection": "Fiction - New Shelf",
+"callNumber": "FICTION PATCHETT A",
+"itemId": "9634569|39999112719750||168",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999113186744||169": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999113186744||169",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|39999112731623||170": {
+"collection": "Lucky Day Collection",
+"callNumber": "LUCKY DAY",
+"itemId": "9634569|39999112731623||170",
+"branch": {
+"name": "BPL- West Roxbury",
+"code": "40"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "BPL- West Roxbury"
+},
+"9634569|31711001934418||171": {
+"collection": "Fiction",
+"callNumber": "Patchett, A",
+"itemId": "9634569|31711001934418||171",
+"branch": {
+"name": "Chelsea Public Library",
+"code": "67"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Chelsea Public Library"
+},
+"9634569|31512005549388||172": {
+"collection": "Fiction - New Shelf",
+"callNumber": "Patchett, A.",
+"itemId": "9634569|31512005549388||172",
+"branch": {
+"name": "Malden Public Library",
+"code": "71"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Malden Public Library"
+},
+"9634569|31512005567737||173": {
+"collection": "Fiction - New Shelf",
+"callNumber": "Patchett, A.",
+"itemId": "9634569|31512005567737||173",
+"branch": {
+"name": "Malden Public Library",
+"code": "71"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Malden Public Library"
+},
+"9634569|31512005568420||174": {
+"collection": "Fiction - New Shelf",
+"callNumber": "Patchett, A.",
+"itemId": "9634569|31512005568420||174",
+"branch": {
+"name": "Malden Public Library",
+"code": "71"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Malden Public Library"
+},
+"9634569|31512005568826||175": {
+"collection": "Fiction - New Shelf",
+"callNumber": "Patchett, A.",
+"itemId": "9634569|31512005568826||175",
+"branch": {
+"name": "Malden Public Library",
+"code": "71"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Held",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Malden Public Library"
+},
+"9634569|31512005569329||176": {
+"collection": "Fiction - New Shelf",
+"callNumber": "Patchett, A.",
+"itemId": "9634569|31512005569329||176",
+"branch": {
+"name": "Malden Public Library",
+"code": "71"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Malden Public Library"
+},
+"9634569|31512005569337||177": {
+"collection": "Fiction - New Shelf",
+"callNumber": "Patchett, A.",
+"itemId": "9634569|31512005569337||177",
+"branch": {
+"name": "Malden Public Library",
+"code": "71"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Transferred",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Malden Public Library"
+},
+"9634569|31512005571945||178": {
+"collection": "Fiction - New Shelf",
+"callNumber": "Patchett, A.",
+"itemId": "9634569|31512005571945||178",
+"branch": {
+"name": "Malden Public Library",
+"code": "71"
+},
+"availability": {
+"status": "UNAVAILABLE",
+"circulationType": "REQUEST",
+"libraryUseOnly": false,
+"libraryStatus": "Out",
+"group": "NOT_AVAILABLE_ITEMS",
+"statusType": "UNAVAILABLE"
+},
+"branchName": "Malden Public Library"
+}
+}
+}
+}

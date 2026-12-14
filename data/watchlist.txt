@@ -1,0 +1,2 @@
+# One per line: an ISBN, a BiblioCommons record id (like S75C1234567) or a title and author.
+# These are always considered for the pool, on top of the catalog searches.

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Borrowed in Boston</title>
+<meta name="claude:search" content="A tracker of the adult books Boston readers are borrowing and waiting for at Boston Public Library, built from public catalog data. Browse the top ten, books on the rise, the hardest to find, favorites by neighborhood, each of the 26 locations, and compare two branches. Laid out like a newspaper books page with cover thumbnails on a deep harbor-blue band.">
+<meta name="description" content="What Boston is reading right now: the most borrowed and most requested adult books at Boston Public Library.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Public+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#overview">Borrowed in Boston</a>
+    <nav class="scroll" aria-label="Sections">
+      <a href="#overview">Overview</a>
+      <a href="#neighborhoods">Neighborhoods</a>
+      <a href="#branch-central">Explore</a>
+      <a href="#compare">Compare</a>
+      <a href="#methodology">Methodology</a>
+    </nav>
+  </div>
+</header>
+<div id="notice"></div>
+<main id="view" class="wrap"><p class="loading">Loading the latest rankings…</p></main>
+<footer class="foot">
+  <div class="wrap">
+    <p>An independent project, not affiliated with Boston Public Library. Built from the library's public catalog: copy statuses and hold counts only, never anything about borrowers. <a href="#methodology">How popularity is measured</a>.</p>
+    <p id="stamp"></p>
+  </div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
