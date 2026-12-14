@@ -2044,31 +2044,61 @@
   "S75C9758495": {
    "at": 1797240742637,
    "ok": true
+  },
+  "S75C9794983": {
+   "at": 1797241819076,
+   "ok": true
+  },
+  "S75C9648823": {
+   "at": 1797241821715,
+   "ok": true
+  },
+  "S75C9701897": {
+   "at": 1797241824244,
+   "ok": true
+  },
+  "S75C9756678": {
+   "at": 1797241828576,
+   "ok": true
+  },
+  "S75C9677006": {
+   "at": 1797241837365,
+   "ok": true
+  },
+  "S75C9637966": {
+   "at": 1797241839217,
+   "ok": true
+  },
+  "S75C9777811": {
+   "at": 1797241844348,
+   "ok": true
+  },
+  "S75C9689634": {
+   "at": 1797241846548,
+   "ok": true
   }
  },
  "lastDiscoveryAt": 1797206932845,
- "lastScanAt": 1797240629640,
+ "lastScanAt": 1797241816649,
  "lastDiscovery": {
-  "at": 1797240207895,
-  "requests": 138,
+  "at": 1797241395520,
+  "requests": 142,
   "minutes": 7,
-  "sweepProgress": "616/666 pages",
+  "sweepProgress": "66/666 pages",
   "refusals": 1,
-  "candidates": 3014,
-  "withDemand": 332,
-  "admitted": 23,
-  "relegated": 10,
+  "candidates": 2753,
+  "withDemand": 364,
+  "admitted": 8,
+  "relegated": 8,
   "relegatedExamples": [
-   "Exhumation (4) → Seek Immediate Shelter (15)",
-   "To Grieve Is To Carry Another Time: A Memoir (5) → A Glorious Fate (14)",
-   "Amazons (5) → Co-existence (13)",
-   "Christabel (5) → Today We Are Cooking (13)",
-   "Lucid Dreams (5) → Veg Everything (13)",
-   "The Witch Of Wall Street: A Novel Of The Gilded Age (5) → Simply Plants (12)",
-   "Malice: An Alex Delaware Novel (5) → Brink (12)",
-   "Love Interest (5) → Protein-packed Vegetarian (11)",
-   "The Rivalry Reset (5) → What Could Possibly Go Right? (10)",
-   "The Girls In The Dark (5) → The Time Tax (10)"
+   "Friend Request (Deluxe Limited Edition) (Original) (6) → The Final Solution to the Jewish Question (28)",
+   "Grenade (6) → Transcription (27)",
+   "The Society Of Forgotten Wives (Original) (6) → The Amateur (25)",
+   "Dead Man's Journey (6) → Luna, Phoenix, Queen (22)",
+   "The Q (6) → Alan Opts Out (20)",
+   "People Pleasing (7) → The Ending Writes Itself (18)",
+   "The Missing (7) → The Four Wives and Five Deaths of Richard Milford (17)",
+   "Centroeuropa (7) → Life Out of Order (16)"
   ],
   "searches": [
    {
@@ -2080,118 +2110,116 @@
     "error": null
    },
    {
-    "query": "business",
+    "query": "race",
     "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 13,
-    "error": null
-   },
-   {
-    "query": "business",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "cooking",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 17,
-    "error": null
-   },
-   {
-    "query": "cooking",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 5,
-    "error": null
-   },
-   {
-    "query": "travel",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "travel",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "essays",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 9,
-    "error": null
-   },
-   {
-    "query": "essays",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "boston",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "boston",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "massachusetts",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "massachusetts",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 10,
+    "pages": 11,
+    "found": 275,
+    "withDemand": 3,
     "error": null
    },
    {
     "query": "race",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 3,
+    "error": null
+   },
+   {
+    "query": "religion",
     "sort": "newly_acquired",
-    "pages": 4,
-    "found": 100,
-    "withDemand": 2,
+    "pages": 15,
+    "found": 375,
+    "withDemand": 6,
+    "error": null
+   },
+   {
+    "query": "religion",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 4,
+    "error": null
+   },
+   {
+    "query": "nature",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 7,
+    "error": null
+   },
+   {
+    "query": "nature",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 3,
+    "error": null
+   },
+   {
+    "query": "fiction",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 0,
+    "error": null
+   },
+   {
+    "query": "fiction",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 7,
+    "error": null
+   },
+   {
+    "query": "novel",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 15,
+    "error": null
+   },
+   {
+    "query": "novel",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 9,
+    "error": null
+   },
+   {
+    "query": "literary fiction",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 39,
+    "error": null
+   },
+   {
+    "query": "literary fiction",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 16,
+    "error": null
+   },
+   {
+    "query": "historical fiction",
+    "sort": "newly_acquired",
+    "pages": 12,
+    "found": 300,
+    "withDemand": 24,
     "error": null
    }
   ]
  },
- "otherStatuses": {
-  "On-Order / ON_ORDER": 8,
-  "In-Process / UNAVAILABLE": 7
- },
+ "otherStatuses": {},
  "unmatchedBranches": [
-  "Chelsea Public Library",
-  "Malden Public Library"
+  "Malden Public Library",
+  "Chelsea Public Library"
  ],
- "discoveryCursor": 616
+ "discoveryCursor": 66,
+ "lastFullSweepAt": 1797241395520
 }
