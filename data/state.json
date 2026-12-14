@@ -528,9 +528,8 @@
    "error": "HTTP 500"
   },
   "S75C9722560": {
-   "at": 1797238550311,
-   "ok": false,
-   "error": "HTTP 500"
+   "at": 1797249590574,
+   "ok": true
   },
   "S75C9728344": {
    "at": 1797242940868,
@@ -1959,95 +1958,95 @@
    "ok": true
   },
   "S75C9711459": {
-   "at": 1797240699298,
+   "at": 1797250015970,
    "ok": true
   },
   "S75C9734412": {
-   "at": 1797240701246,
+   "at": 1797250017928,
    "ok": true
   },
   "S75C9784034": {
-   "at": 1797240703164,
+   "at": 1797250019938,
    "ok": true
   },
   "S75C9776909": {
-   "at": 1797240705048,
+   "at": 1797250021876,
    "ok": true
   },
   "S75C9803755": {
-   "at": 1797240706919,
+   "at": 1797250023786,
    "ok": true
   },
   "S75C9766180": {
-   "at": 1797240708941,
+   "at": 1797250025682,
    "ok": true
   },
   "S75C9749223": {
-   "at": 1797240711019,
+   "at": 1797250027565,
    "ok": true
   },
   "S75C9728328": {
-   "at": 1797240712918,
+   "at": 1797250029423,
    "ok": true
   },
   "S75C9782372": {
-   "at": 1797240714759,
+   "at": 1797250031306,
    "ok": true
   },
   "S75C9777617": {
-   "at": 1797240716734,
+   "at": 1797250033263,
    "ok": true
   },
   "S75C9748094": {
-   "at": 1797240718650,
+   "at": 1797250035086,
    "ok": true
   },
   "S75C9751270": {
-   "at": 1797240720549,
+   "at": 1797250036974,
    "ok": true
   },
   "S75C9785648": {
-   "at": 1797240722440,
+   "at": 1797250038892,
    "ok": true
   },
   "S75C9668938": {
-   "at": 1797240724506,
+   "at": 1797250040791,
    "ok": true
   },
   "S75C9761510": {
-   "at": 1797240726487,
+   "at": 1797250042685,
    "ok": true
   },
   "S75C9784213": {
-   "at": 1797240728475,
+   "at": 1797250044638,
    "ok": true
   },
   "S75C9712127": {
-   "at": 1797240730641,
+   "at": 1797250046509,
    "ok": true
   },
   "S75C9724518": {
-   "at": 1797240732545,
+   "at": 1797250048367,
    "ok": true
   },
   "S75C9761500": {
-   "at": 1797240734468,
+   "at": 1797250050926,
    "ok": true
   },
   "S75C9727572": {
-   "at": 1797240736587,
+   "at": 1797250054922,
    "ok": true
   },
   "S75C9753278": {
-   "at": 1797240738505,
+   "at": 1797250057760,
    "ok": true
   },
   "S75C9770530": {
-   "at": 1797240740514,
+   "at": 1797250060441,
    "ok": true
   },
   "S75C9758495": {
-   "at": 1797240742637,
+   "at": 1797250063279,
    "ok": true
   },
   "S75C9794983": {
@@ -2117,116 +2116,34 @@
   "S75C9683983": {
    "at": 1797244636546,
    "ok": true
+  },
+  "S75C9683990": {
+   "at": 1797250014119,
+   "ok": true
   }
  },
  "lastDiscoveryAt": 1797206932845,
- "lastScanAt": 1797248991346,
+ "lastScanAt": 1797250012136,
  "lastDiscovery": {
-  "at": 1797249193997,
-  "requests": 120,
-  "minutes": 5.8,
-  "sweepProgress": "665/666 pages",
-  "refusals": 2,
-  "candidates": 2616,
-  "withDemand": 311,
-  "admitted": 0,
-  "relegated": 0,
-  "relegatedExamples": [],
+  "at": 1797249590576,
+  "requests": 139,
+  "minutes": 7,
+  "sweepProgress": "112/666 pages",
+  "refusals": 1,
+  "candidates": 2299,
+  "withDemand": 403,
+  "admitted": 1,
+  "relegated": 1,
+  "relegatedExamples": [
+   "The Haunting of Hill House (8) → Brain Damage (22)"
+  ],
   "searches": [
    {
     "query": "callnumber:\"LUCKY DAY\"",
     "sort": "relevance",
     "pages": 26,
     "found": 639,
-    "withDemand": 284,
-    "error": null
-   },
-   {
-    "query": "essays",
-    "sort": "newly_acquired",
-    "pages": 2,
-    "found": 50,
-    "withDemand": 0,
-    "error": null
-   },
-   {
-    "query": "essays",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "boston",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "boston",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "massachusetts",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "massachusetts",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 10,
-    "error": null
-   },
-   {
-    "query": "race",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 5,
-    "error": null
-   },
-   {
-    "query": "race",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 3,
-    "error": null
-   },
-   {
-    "query": "religion",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "religion",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "nature",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 7,
+    "withDemand": 285,
     "error": null
    },
    {
@@ -2234,29 +2151,123 @@
     "sort": "published_date",
     "pages": 1,
     "found": 25,
+    "withDemand": 2,
+    "error": null
+   },
+   {
+    "query": "fiction",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
     "withDemand": 0,
-    "error": "HTTP 403: catalog is refusing requests"
+    "error": null
+   },
+   {
+    "query": "fiction",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 7,
+    "error": null
+   },
+   {
+    "query": "novel",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 15,
+    "error": null
+   },
+   {
+    "query": "novel",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 9,
+    "error": null
+   },
+   {
+    "query": "literary fiction",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 39,
+    "error": null
+   },
+   {
+    "query": "literary fiction",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 16,
+    "error": null
+   },
+   {
+    "query": "historical fiction",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 26,
+    "error": null
+   },
+   {
+    "query": "historical fiction",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 9,
+    "error": null
+   },
+   {
+    "query": "mystery",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 36,
+    "error": null
+   },
+   {
+    "query": "mystery",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 11,
+    "error": null
+   },
+   {
+    "query": "thriller",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 42,
+    "error": null
+   },
+   {
+    "query": "thriller",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 14,
+    "error": null
+   },
+   {
+    "query": "suspense",
+    "sort": "newly_acquired",
+    "pages": 4,
+    "found": 100,
+    "withDemand": 4,
+    "error": null
    }
   ]
  },
  "otherStatuses": {
-  "In-Process / UNAVAILABLE": 15
+  "On-Order / ON_ORDER": 8,
+  "In-Process / UNAVAILABLE": 7
  },
  "unmatchedBranches": [
-  "Chelsea Public Library",
   "Malden Public Library",
-  "BPS- Boston Latin School",
-  "BPS- Madison Park Technical Vocational HS",
-  "BPS- Fenway High School",
-  "BPS- English High School",
-  "Fisher College Library",
-  "BPS- Boston Adult Technical Academy",
-  "BPS- Boston Latin Academy",
-  "BPS- Quincy Upper School",
-  "BPS- Boston International HS and Newcomers Academy",
-  "BPS- Ruth Batson Academy",
-  "BPS- Boston Collaborative High School"
+  "Chelsea Public Library"
  ],
- "discoveryCursor": 665,
- "lastFullSweepAt": 1797241395520
+ "discoveryCursor": 112,
+ "lastFullSweepAt": 1797249590576
 }
