@@ -530,95 +530,95 @@
    "error": "HTTP 500"
   },
   "S75C9728344": {
-   "at": 1797233581435,
+   "at": 1797242940868,
    "ok": true
   },
   "S75C9683984": {
-   "at": 1797233584396,
+   "at": 1797242943311,
    "ok": true
   },
   "S75C9750419": {
-   "at": 1797233589813,
+   "at": 1797242945266,
    "ok": true
   },
   "S75C9723654": {
-   "at": 1797233591855,
+   "at": 1797242947280,
    "ok": true
   },
   "S75C9736603": {
-   "at": 1797233593853,
+   "at": 1797242949160,
    "ok": true
   },
   "S75C9000315": {
-   "at": 1797233595859,
+   "at": 1797242951097,
    "ok": true
   },
   "S75C9687083": {
-   "at": 1797233597910,
+   "at": 1797242952976,
    "ok": true
   },
   "S75C9795011": {
-   "at": 1797233599913,
+   "at": 1797242954888,
    "ok": true
   },
   "S75C9722227": {
-   "at": 1797233603060,
+   "at": 1797242957101,
    "ok": true
   },
   "S75C9750401": {
-   "at": 1797233605082,
+   "at": 1797242959389,
    "ok": true
   },
   "S75C9808076": {
-   "at": 1797233607132,
+   "at": 1797242961371,
    "ok": true
   },
   "S75C9689616": {
-   "at": 1797233609191,
+   "at": 1797242963326,
    "ok": true
   },
   "S75C9782610": {
-   "at": 1797233611126,
+   "at": 1797242965275,
    "ok": true
   },
   "S75C9784178": {
-   "at": 1797233613025,
+   "at": 1797242967182,
    "ok": true
   },
   "S75C9749153": {
-   "at": 1797233615084,
+   "at": 1797242969060,
    "ok": true
   },
   "S75C9665216": {
-   "at": 1797233617090,
+   "at": 1797242970917,
    "ok": true
   },
   "S75C9764004": {
-   "at": 1797233619216,
+   "at": 1797242972784,
    "ok": true
   },
   "S75C9763099": {
-   "at": 1797233621419,
+   "at": 1797242974666,
    "ok": true
   },
   "S75C9671340": {
-   "at": 1797233623331,
+   "at": 1797242976534,
    "ok": true
   },
   "S75C9749218": {
-   "at": 1797233625467,
+   "at": 1797242978436,
    "ok": true
   },
   "S75C9701912": {
-   "at": 1797233627494,
+   "at": 1797242980462,
    "ok": true
   },
   "S75C9784527": {
-   "at": 1797233629405,
+   "at": 1797242982422,
    "ok": true
   },
   "S75C9576040": {
-   "at": 1797233631618,
+   "at": 1797242985318,
    "ok": true
   },
   "S75C9684576": {
@@ -2076,29 +2076,56 @@
   "S75C9689634": {
    "at": 1797241846548,
    "ok": true
+  },
+  "S75C9576045": {
+   "at": 1797242922129,
+   "ok": true
+  },
+  "S75C9633688": {
+   "at": 1797242927005,
+   "ok": true
+  },
+  "S75C9803398": {
+   "at": 1797242930248,
+   "ok": true
+  },
+  "S75C9708118": {
+   "at": 1797242932342,
+   "ok": true
+  },
+  "S75C9753891": {
+   "at": 1797242934471,
+   "ok": true
+  },
+  "S75C9724017": {
+   "at": 1797242936516,
+   "ok": true
+  },
+  "S75C9771670": {
+   "at": 1797242938652,
+   "ok": true
   }
  },
  "lastDiscoveryAt": 1797206932845,
- "lastScanAt": 1797241816649,
+ "lastScanAt": 1797242918467,
  "lastDiscovery": {
-  "at": 1797241395520,
+  "at": 1797242497761,
   "requests": 142,
   "minutes": 7,
-  "sweepProgress": "66/666 pages",
+  "sweepProgress": "198/666 pages",
   "refusals": 1,
-  "candidates": 2753,
-  "withDemand": 364,
-  "admitted": 8,
-  "relegated": 8,
+  "candidates": 2424,
+  "withDemand": 390,
+  "admitted": 7,
+  "relegated": 7,
   "relegatedExamples": [
-   "Friend Request (Deluxe Limited Edition) (Original) (6) → The Final Solution to the Jewish Question (28)",
-   "Grenade (6) → Transcription (27)",
-   "The Society Of Forgotten Wives (Original) (6) → The Amateur (25)",
-   "Dead Man's Journey (6) → Luna, Phoenix, Queen (22)",
-   "The Q (6) → Alan Opts Out (20)",
-   "People Pleasing (7) → The Ending Writes Itself (18)",
-   "The Missing (7) → The Four Wives and Five Deaths of Richard Milford (17)",
-   "Centroeuropa (7) → Life Out of Order (16)"
+   "The Vanished Sister (7) → The Astral Library (37)",
+   "The Worst Wife (8) → Anatomy of An Alibi (30)",
+   "Bad Idea (Standard Edition) (8) → Murmuration (30)",
+   "Alexander (8) → The Family Cross (21)",
+   "New and Selected Stories (8) → Assassin's Apprentice (20)",
+   "Perfect In Death (8) → Grim Tidings (19)",
+   "The Undercover Bookshop (8) → The Heights (17)"
   ],
   "searches": [
    {
@@ -2106,83 +2133,19 @@
     "sort": "relevance",
     "pages": 26,
     "found": 639,
-    "withDemand": 277,
+    "withDemand": 276,
     "error": null
    },
    {
-    "query": "race",
+    "query": "historical fiction",
     "sort": "newly_acquired",
-    "pages": 11,
-    "found": 275,
-    "withDemand": 3,
-    "error": null
-   },
-   {
-    "query": "race",
-    "sort": "published_date",
     "pages": 3,
     "found": 75,
-    "withDemand": 3,
+    "withDemand": 2,
     "error": null
    },
    {
-    "query": "religion",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "religion",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 4,
-    "error": null
-   },
-   {
-    "query": "nature",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "nature",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 3,
-    "error": null
-   },
-   {
-    "query": "fiction",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 0,
-    "error": null
-   },
-   {
-    "query": "fiction",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 7,
-    "error": null
-   },
-   {
-    "query": "novel",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 15,
-    "error": null
-   },
-   {
-    "query": "novel",
+    "query": "historical fiction",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
@@ -2190,36 +2153,128 @@
     "error": null
    },
    {
-    "query": "literary fiction",
+    "query": "mystery",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 39,
+    "withDemand": 36,
     "error": null
    },
    {
-    "query": "literary fiction",
+    "query": "mystery",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
-    "withDemand": 16,
+    "withDemand": 11,
     "error": null
    },
    {
-    "query": "historical fiction",
+    "query": "thriller",
     "sort": "newly_acquired",
-    "pages": 12,
-    "found": 300,
-    "withDemand": 24,
+    "pages": 15,
+    "found": 375,
+    "withDemand": 42,
+    "error": null
+   },
+   {
+    "query": "thriller",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 14,
+    "error": null
+   },
+   {
+    "query": "suspense",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 27,
+    "error": null
+   },
+   {
+    "query": "suspense",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 13,
+    "error": null
+   },
+   {
+    "query": "detective",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 40,
+    "error": null
+   },
+   {
+    "query": "detective",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 14,
+    "error": null
+   },
+   {
+    "query": "romance",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 19,
+    "error": null
+   },
+   {
+    "query": "romance",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 8,
+    "error": null
+   },
+   {
+    "query": "romantasy",
+    "sort": "newly_acquired",
+    "pages": 1,
+    "found": 5,
+    "withDemand": 0,
+    "error": null
+   },
+   {
+    "query": "romantasy",
+    "sort": "published_date",
+    "pages": 1,
+    "found": 5,
+    "withDemand": 0,
+    "error": null
+   },
+   {
+    "query": "fantasy",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 19,
+    "error": null
+   },
+   {
+    "query": "fantasy",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 10,
     "error": null
    }
   ]
  },
- "otherStatuses": {},
+ "otherStatuses": {
+  "In-Process / UNAVAILABLE": 2,
+  "On-Order / ON_ORDER": 17
+ },
  "unmatchedBranches": [
+  "Chelsea Public Library",
   "Malden Public Library",
-  "Chelsea Public Library"
+  "BPS- Boston Latin School"
  ],
- "discoveryCursor": 66,
+ "discoveryCursor": 198,
  "lastFullSweepAt": 1797241395520
 }
