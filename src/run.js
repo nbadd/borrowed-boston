@@ -13,6 +13,16 @@ import { SCORE } from './config.js';
 const DAY = 86400000;
 const OUT = process.env.SITE_DATA || path.resolve('site/data/rankings.json');
 
+// Drop what the site doesn't show (smaller file, faster load on phones).
+export function forSite(r) {
+  const books = {};
+  for (const [id, b] of Object.entries(r.books)) { const { history, pressure, ...rest } = b; books[id] = rest; }
+  const branches = {};
+  for (const [code, b] of Object.entries(r.branches)) { const { rising, ...rest } = b; branches[code] = rest; }
+  const { rising, scarce, similarity, retire, ...rest } = r;
+  return { ...rest, books, branches };
+}
+
 export function buildSite({ store, now = Date.now(), out = OUT, log = console.log }) {
   const rows = store.readSnapshots(now - 70 * DAY);
   const pool = store.readPool();
@@ -22,7 +32,7 @@ export function buildSite({ store, now = Date.now(), out = OUT, log = console.lo
   if (retired.length) { store.writePool(pool); log(`retired: ${retired.join('; ')}`); }
   store.prune(now - SCORE.retentionDays * DAY);
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  fs.writeFileSync(out, JSON.stringify(r));
+  fs.writeFileSync(out, JSON.stringify(forSite(r)));
   log(`score: ${r.totals.titles} titles ranked, ${r.historyDays} days of history${r.provisional ? ' (provisional)' : ''}`);
   return r;
 }

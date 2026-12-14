@@ -203,12 +203,13 @@ export function computeRankings({ rows, pool, now = Date.now(), lastScanAt = nul
         risingB.push({ id, momentum: ln1p(RW * (eLast / cLast - ePrev / cPrev)), score, total: c.total, available: c.available });
       }
     }
-    const ranked = dedupe(list.sort((x, y) => y.score - x.score));
+    // Ties (common before checkouts build up) go to the book with more demand citywide.
+    const ranked = dedupe(list.sort((x, y) => y.score - x.score || (stats[y.id]?.score ?? 0) - (stats[x.id]?.score ?? 0)));
     const bCut = ranked[SCORE.topN - 1]?.score ?? ranked[ranked.length - 1]?.score ?? 1;
     const topIds = new Set(ranked.slice(0, SCORE.topN).map((s) => s.id));
     top20[b.code] = ranked.slice(0, 20).map((s) => workKey(pool.titles[s.id]));
     branches[b.code] = {
-      code: b.code, name: b.name, region: b.region,
+      code: b.code, name: b.name, region: b.region, closed: b.closed || null,
       copies, out,
       popular: ranked.slice(0, SCORE.topN).map(slim),
       rising: dedupe(risingB.filter((s) => !topIds.has(s.id)).map((s) => ({ ...s, order: s.momentum * (s.score / (s.score + bCut)) }))

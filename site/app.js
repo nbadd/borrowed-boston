@@ -28,7 +28,7 @@ window.coverFail = (img) => {
 };
 window.coverCheck = (img) => { if (img.naturalWidth < 10) window.coverFail(img); };
 const tags = (b) => (b?.tags || []).length ? `<br><span class="tags">${b.tags.map(esc).join(' &middot; ')}</span>` : '';
-const branchLink = (code) => `<a href="#branch-${esc(code)}">${esc(branchName(code))}</a>`;
+const branchLink = (code) => `<a href="#branch-${esc(code)}">${esc(branchName(code))}</a>${D.branches?.[code]?.closed ? ' (closed)' : ''}`;
 function ago(ms) {
   if (!ms) return 'never';
   const m = Math.round((Date.now() - ms) / 60000);
@@ -89,6 +89,7 @@ function branch(code) {
   return `<p class="small"><a href="#home" onclick="if (history.length > 1) { history.back(); return false; }">&laquo; Back</a></p>
     <h2>${esc(b.name)}</h2>
     <p class="small">${region ? `${esc(region.name)}. ` : ''}Other branch: <select id="bsel" aria-label="Choose a branch">${options}</select></p>
+    ${b.closed ? `<p class="note">${esc(b.closed)} Its holds are picked up at Central.</p>` : ''}
     <p>${fmt(b.copies)} copies of tracked books belong to this branch, and ${b.copies ? Math.round((b.out / b.copies) * 100) : 0}% are checked out.</p>
     <h3>Most popular here</h3>
     ${b.popular.length ? `<table><tr><th class="n">#</th><th></th><th>Title</th><th class="hide-sm">Author</th><th class="n">On shelf here</th></tr>

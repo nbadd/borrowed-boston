@@ -58,6 +58,7 @@ echo "-- data"
 curl -s --max-time 20 "${SITE}data/rankings.json" | node -e '
 let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const r=JSON.parse(s);const b=Object.values(r.books);
 console.log(`generated ${new Date(r.generatedAt).toLocaleString()}, ${r.totals.titles} titles, #1: ${r.books[r.popular[0]?.id]?.title}`);
+console.log(`checkouts seen in last 28 days: ${r.totals.borrows28}, history: ${r.historyDays} days${r.provisional ? " (provisional)" : ""}`);
 console.log(`books with covers ${b.filter(x=>x.cover).length}/${b.length}, descriptions ${b.filter(x=>x.description).length}, tags ${b.filter(x=>(x.tags||[]).length).length}`);
 }catch(e){console.log("could not read rankings.json from the live site")}})'
 echo "== done =="

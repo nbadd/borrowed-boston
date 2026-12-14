@@ -17,7 +17,7 @@ export const REGIONS = [
     { code: 'chinatown', name: 'Chinatown', match: ['chinatown'] },
     { code: 'north-end', name: 'North End', match: ['north end'] },
     { code: 'west-end', name: 'West End', match: ['west end'] },
-    { code: 'south-end', name: 'South End', match: ['south end'] },
+    { code: 'south-end', name: 'South End', match: ['south end'], closed: 'Closed since April 2021 after repeated flooding.' },
   ] },
   { id: 'harbor', name: 'Charlestown & East Boston', branches: [
     { code: 'charlestown', name: 'Charlestown', match: ['charlestown'] },
@@ -114,8 +114,8 @@ export const POOL = {
 };
 
 export const SCAN = {
-  maxTitlesPerRun: 400,
-  timeBudgetMs: 15 * 60 * 1000,
+  maxTitlesPerRun: 520,
+  timeBudgetMs: 22 * 60 * 1000, // ~500 titles at ~30 a minute
   // About 30 requests a minute. The catalog refused requests at roughly 45 a
   // minute sustained, so this leaves headroom.
   concurrency: 1,
@@ -123,7 +123,7 @@ export const SCAN = {
   rateLimitPauseMs: 90 * 1000, // wait this long after a refusal before one retry
   cooldownMs: 150 * 60 * 1000, // after a successful scan (runs are every 3 hours)
   failureBackoffMs: 3 * 60 * 60 * 1000,
-  userAgent: 'BorrowedInBoston/1.0 (+https://github.com/your-name/borrowed-boston)',
+  userAgent: 'BorrowedInBoston/1.0 (+https://github.com/nbadd/borrowed-boston)',
 };
 
 export const SCORE = {
