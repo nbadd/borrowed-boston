@@ -1,5 +1,5 @@
 :root { color-scheme: light; }
-body { background: #fff; color: #000; font: 15px/1.45 Arial, Helvetica, sans-serif; max-width: 760px; margin: 0 auto; padding: 16px; }
+body { background: #fff; color: #000; font: 15px/1.45 Arial, Helvetica, sans-serif; max-width: 1200px; margin: 0 auto; padding: 16px 24px; }
 a { color: #0000ee; }
 a:visited { color: #551a8b; }
 h1 { font-size: 24px; margin: 8px 0 4px; }
