@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { DISCOVERY, POOL } from './config.js';
-import { isAdultBook, demand } from './catalog.js';
+import { isAdultBook, demand, cleanTags } from './catalog.js';
 
 const DAY = 86400000;
 
@@ -29,7 +29,8 @@ function fillDetails(t, b) {
   if (!t.cover && b.cover) t.cover = b.cover;
   if (!t.description && b.description) t.description = b.description;
   else if (t.description === undefined) t.description = b.description ?? null;
-  if ((!t.tags || !t.tags.length) && b.tags && b.tags.length) t.tags = b.tags;
+  // Rebuild tags when today's are better (e.g. the old ones were mostly junk).
+  if (b.tags && b.tags.length > cleanTags(t.tags, t.author).length) t.tags = b.tags;
 }
 
 async function nytIsbns(fetchImpl, key) {

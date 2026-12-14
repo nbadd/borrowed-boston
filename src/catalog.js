@@ -102,17 +102,43 @@ export function cleanDescription(d) {
 // A few readable tags: fiction or nonfiction, the bookstore-style category
 // ("Fiction/Literary" becomes "Literary"), specific genres, then topics.
 const GENERIC = /^(novels?|fiction|nonfiction|non-fiction|text|large type books|electronic books|books|print books|literature)$/i;
+// Tidy one tag, or return null to drop it. Drops pieces of web links that some
+// catalog subject entries contain (id.loc.gov, worldcat, ID numbers), French
+// genre labels, and dates; turns "Churchill, Winston, 1874-1965" into
+// "Winston Churchill".
+const JUNK = /^(rwo|agents?|entity|worldcat|authorities|names|subjects|id|isni|fast|viaf|lcsh|etc)$/i;
+export function cleanTag(tag) {
+  let t = String(tag || '').replace(/\s+/g, ' ').trim();
+  if (!t || /https?:|www\.|\.(org|gov|com|net|edu)\b|^\d[\d\s-]*$/i.test(t) || JUNK.test(t)) return null;
+  if (/^romans?\b|nouvelles/i.test(t)) return null;
+  const name = t.match(/^([^,]+), ([^,]+?),? \d{4}\??-(\d{4}\??)?(\s.*)?$/);
+  if (name) return name[4] ? null : `${name[2]} ${name[1]}`; // skip "…, 1979- Family" variants
+  t = t.replace(/\s*\((fiction|nonfiction)\)$/i, '').replace(/,?\s+\d{4}\??-(\d{4}\??)?$/, '').trim();
+  return t || null;
+}
+export const cleanTags = (tags, author = '') => {
+  const out = [];
+  const a = String(author).replace(/[,.]?\s*\d{4}.*$/, '').trim().toLowerCase(); // "Franklyn, Sofia"
+  for (const g of tags || []) {
+    let c = cleanTag(g);
+    if (c && a && c.toLowerCase().startsWith(a)) c = null; // the book's own author ("Franklyn, Sofia", "Hackney, Emilee Family")
+    if (c) c = c.replace(/^(.+), (The|A|An)$/, '$2 $1'); // "Future, The" -> "The Future"
+    if (c && !out.some((x) => x.toLowerCase() === c.toLowerCase())) out.push(c);
+  }
+  return out.slice(0, 4);
+};
+
 const BLAND = /interpersonal relations|man-woman relationships|social life and customs|manners and customs|united states|^women$|^men$/i;
 export function makeTags(info) {
   const out = [];
   const add = (t) => {
-    t = String(t || '').replace(/\s+/g, ' ').replace(/[.,;]$/, '').trim();
+    t = cleanTag(String(t || '').replace(/\s+/g, ' ').replace(/[.,;]$/, '').trim());
     if (!t || t.length > 32) return;
     if (!out.some((x) => x.toLowerCase() === t.toLowerCase())) out.push(t[0].toUpperCase() + t.slice(1));
   };
   if (info.contentType === 'FICTION') add('Fiction');
   else if (info.contentType === 'NONFICTION') add('Nonfiction');
-  const subjects = [].concat(info.subjectHeadings || []);
+  const subjects = [].concat(info.subjectHeadings || []).filter((h) => typeof h === 'string' && !/:\/\/|https?:|www\./i.test(h));
   for (const h of subjects) if (h.includes('/')) h.split('/').slice(1).forEach((x) => { if (!GENERIC.test(x.trim()) && !/^general$/i.test(x.trim())) add(x); });
   for (const g of [].concat(info.genreForm || [])) if (!GENERIC.test(g.trim())) add(g.replace(/\s+fiction$/i, ' fiction'));
   for (const h of subjects) {

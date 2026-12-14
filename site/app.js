@@ -49,7 +49,6 @@ function home() {
     ${D.comingSoon.map((s) => `<tr><td class="c">${cover(D.books[s.id])}</td><td>${title(s.id)}${tags(D.books[s.id])}</td><td class="hide-sm">${esc(author(D.books[s.id]?.author))}</td><td class="n">${fmt(s.holds)}</td><td class="n">${fmt(s.onOrder)}</td></tr>`).join('')}
     </table>` : '';
   return `<h2>Most popular</h2>
-    <p class="small">Ranked by checkouts seen over the last eight weeks, with copies out now and the holds list adding a little.</p>
     ${popular}${soon}`;
 }
 
@@ -109,7 +108,7 @@ function methodology() {
   <h3>Most requested, not out yet</h3>
   <p>Titles with no copies in circulation yet, only copies on order or being processed, sorted by holds.</p>
   <h3>Neighborhoods</h3>
-  <p>Each branch gets its own ranking: ln(1 + B) + 0.25 &times; ln(1 + copies out now), counting only copies that belong to that branch. A neighborhood favorite is a book in the top five at two or more of the area's branches.</p>
+  <p>Each branch is ranked the same way, counting only copies that belong to that branch. The catalog reports holds only citywide, so each branch takes a share of a book's holds in proportion to the copies it owns: a branch with 4 of a book's 154 copies gets 4/154 of its holds. A neighborhood favorite is a book in the top five at two or more of the area's branches.</p>
   <h3>Which books</h3>
   <p>Adult physical books only. Candidates come from two places. Every run reads BPL's Lucky Day collection, the extra copies the library buys of the titles it expects the most demand for. And every day the site searches the catalog across dozens of genres and subjects for recently added and published books. From those, it keeps up to 500 with the most demand (holds plus copies checked out, at least 8 to join). A title leaves after a month with fewer than 10 holds, fewer than 10 checkouts and no change on the shelves. Copies at other libraries in the network, such as Malden and Chelsea, aren't counted.</p>
   <h3>Caveats</h3>

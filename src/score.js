@@ -8,7 +8,7 @@
 import { SCORE, BRANCHES, BRANCH_BY_CODE, DISPLAY_REGIONS, LIBRARY } from './config.js';
 import { fromRow } from './store.js';
 import { workKey, retire } from './discover.js';
-import { cleanTitle } from './catalog.js';
+import { cleanTitle, cleanTags } from './catalog.js';
 
 const DAY = 86400000;
 const ln1p = Math.log1p;
@@ -195,8 +195,13 @@ export function computeRankings({ rows, pool, now = Date.now(), lastScanAt = nul
       if (!c.total) continue;
       copies += c.total; out += c.out;
       const B = borrowScore(a, b.code);
-      const score = ln1p(B) + 0.25 * ln1p(c.out);
-      if (score > 0) list.push({ id, score, B, loans: c.out, total: c.total, available: c.available });
+      // Holds are only known citywide. They're filled from every branch's
+      // copies, so each branch takes a share in proportion to the copies it
+      // owns. Branch scores then use the same ingredients as the citywide
+      // score, and the branch shares add up to the citywide holds.
+      const holdsShare = stats[id].total ? (stats[id].holds || 0) * (c.total / stats[id].total) : 0;
+      const score = ln1p(B) + 0.25 * ln1p(c.out) + 0.25 * ln1p(holdsShare);
+      if (score > 0) list.push({ id, score, B, loans: c.out, total: c.total, available: c.available, holdsShare: Math.round(holdsShare) });
       const eLast = a.sumEvents(0, RW, b.code), ePrev = a.sumEvents(RW, 2 * RW, b.code);
       const cLast = a.cov(0, RW), cPrev = a.cov(RW, 2 * RW);
       const minCov = provisional ? 3 : SCORE.risingMinCovered;
@@ -251,7 +256,7 @@ export function computeRankings({ rows, pool, now = Date.now(), lastScanAt = nul
       .sort((x, y) => y.total - x.total);
     books[id] = {
       id, title: cleanTitle(t.title), author: t.author, year: t.year, isbn: t.isbn,
-      description: t.description || null, tags: t.tags || [],
+      description: t.description || null, tags: cleanTags(t.tags, t.author),
       url: LIBRARY.recordUrl(id),
       cover: t.cover || (t.isbn ? `https://covers.openlibrary.org/b/isbn/${t.isbn}-M.jpg?default=false` : null),
       holds: s.holds, total: s.total, onOrder: s.onOrder, available: s.available, loans: s.loans, pressure: s.pressure,

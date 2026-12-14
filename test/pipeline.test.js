@@ -183,3 +183,13 @@ test('edition noise is stripped from titles', async () => {
   assert.equal(cleanTitle("27 Stars: A Women's Murder Club Thriller"), "27 Stars: A Women's Murder Club Thriller");
   assert.equal(cleanTitle('The Occidental Book[s] of the Dead'), 'The Occidental Book[s] of the Dead');
 });
+
+test('junk tags are dropped and names tidied', async () => {
+  const { cleanTags, makeTags } = await import('../src/catalog.js');
+  assert.deepEqual(cleanTags(['Fiction', 'Id.oclc.org', 'Worldcat', 'Entity', 'Rwo', '0000000109024891', 'Literary']), ['Fiction', 'Literary']);
+  assert.deepEqual(cleanTags(['Churchill, Winston, 1874-1965', 'Perry, Sarah, 1979- Family', 'Romans, Nouvelles, Etc']), ['Winston Churchill']);
+  assert.deepEqual(cleanTags(['Thrillers (Fiction)', 'Arab-Israeli conflict 1993-']), ['Thrillers', 'Arab-Israeli conflict']);
+  assert.deepEqual(cleanTags(['Nonfiction', 'Franklyn, Sofia', 'Future, The'], 'Franklyn, Sofia'), ['Nonfiction', 'The Future']);
+  const tags = makeTags({ contentType: 'FICTION', subjectHeadings: ['http://id.oclc.org/worldcat/entity/E39PBJ', 'Fiction/Literary', 'Korean Americans Fiction'] });
+  assert.deepEqual(tags, ['Fiction', 'Literary', 'Korean Americans']);
+});
