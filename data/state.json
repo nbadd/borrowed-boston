@@ -1952,40 +1952,143 @@
   "S75C9708073": {
    "at": 1797239556377,
    "ok": true
+  },
+  "S75C9711459": {
+   "at": 1797240699298,
+   "ok": true
+  },
+  "S75C9734412": {
+   "at": 1797240701246,
+   "ok": true
+  },
+  "S75C9784034": {
+   "at": 1797240703164,
+   "ok": true
+  },
+  "S75C9776909": {
+   "at": 1797240705048,
+   "ok": true
+  },
+  "S75C9803755": {
+   "at": 1797240706919,
+   "ok": true
+  },
+  "S75C9766180": {
+   "at": 1797240708941,
+   "ok": true
+  },
+  "S75C9749223": {
+   "at": 1797240711019,
+   "ok": true
+  },
+  "S75C9728328": {
+   "at": 1797240712918,
+   "ok": true
+  },
+  "S75C9782372": {
+   "at": 1797240714759,
+   "ok": true
+  },
+  "S75C9777617": {
+   "at": 1797240716734,
+   "ok": true
+  },
+  "S75C9748094": {
+   "at": 1797240718650,
+   "ok": true
+  },
+  "S75C9751270": {
+   "at": 1797240720549,
+   "ok": true
+  },
+  "S75C9785648": {
+   "at": 1797240722440,
+   "ok": true
+  },
+  "S75C9668938": {
+   "at": 1797240724506,
+   "ok": true
+  },
+  "S75C9761510": {
+   "at": 1797240726487,
+   "ok": true
+  },
+  "S75C9784213": {
+   "at": 1797240728475,
+   "ok": true
+  },
+  "S75C9712127": {
+   "at": 1797240730641,
+   "ok": true
+  },
+  "S75C9724518": {
+   "at": 1797240732545,
+   "ok": true
+  },
+  "S75C9761500": {
+   "at": 1797240734468,
+   "ok": true
+  },
+  "S75C9727572": {
+   "at": 1797240736587,
+   "ok": true
+  },
+  "S75C9753278": {
+   "at": 1797240738505,
+   "ok": true
+  },
+  "S75C9770530": {
+   "at": 1797240740514,
+   "ok": true
+  },
+  "S75C9758495": {
+   "at": 1797240742637,
+   "ok": true
   }
  },
  "lastDiscoveryAt": 1797206932845,
- "lastScanAt": 1797239029037,
+ "lastScanAt": 1797240629640,
  "lastDiscovery": {
-  "at": 1797238550314,
-  "requests": 147,
-  "minutes": 8,
-  "sweepProgress": "504/666 pages",
+  "at": 1797240207895,
+  "requests": 138,
+  "minutes": 7,
+  "sweepProgress": "616/666 pages",
   "refusals": 1,
-  "candidates": 2842,
-  "withDemand": 355,
-  "admitted": 127,
-  "relegated": 0,
-  "relegatedExamples": [],
+  "candidates": 3014,
+  "withDemand": 332,
+  "admitted": 23,
+  "relegated": 10,
+  "relegatedExamples": [
+   "Exhumation (4) → Seek Immediate Shelter (15)",
+   "To Grieve Is To Carry Another Time: A Memoir (5) → A Glorious Fate (14)",
+   "Amazons (5) → Co-existence (13)",
+   "Christabel (5) → Today We Are Cooking (13)",
+   "Lucid Dreams (5) → Veg Everything (13)",
+   "The Witch Of Wall Street: A Novel Of The Gilded Age (5) → Simply Plants (12)",
+   "Malice: An Alex Delaware Novel (5) → Brink (12)",
+   "Love Interest (5) → Protein-packed Vegetarian (11)",
+   "The Rivalry Reset (5) → What Could Possibly Go Right? (10)",
+   "The Girls In The Dark (5) → The Time Tax (10)"
+  ],
   "searches": [
    {
     "query": "callnumber:\"LUCKY DAY\"",
     "sort": "relevance",
     "pages": 26,
     "found": 639,
-    "withDemand": 293,
+    "withDemand": 277,
     "error": null
    },
    {
-    "query": "history",
+    "query": "business",
     "sort": "newly_acquired",
-    "pages": 4,
-    "found": 100,
-    "withDemand": 5,
+    "pages": 15,
+    "found": 375,
+    "withDemand": 13,
     "error": null
    },
    {
-    "query": "history",
+    "query": "business",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
@@ -1993,15 +2096,15 @@
     "error": null
    },
    {
-    "query": "politics",
+    "query": "cooking",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 5,
+    "withDemand": 17,
     "error": null
    },
    {
-    "query": "politics",
+    "query": "cooking",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
@@ -2009,63 +2112,15 @@
     "error": null
    },
    {
-    "query": "current events",
-    "sort": "newly_acquired",
-    "pages": 3,
-    "found": 71,
-    "withDemand": 0,
-    "error": null
-   },
-   {
-    "query": "current events",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 71,
-    "withDemand": 0,
-    "error": null
-   },
-   {
-    "query": "true crime",
+    "query": "travel",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 8,
-    "error": null
-   },
-   {
-    "query": "true crime",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "science",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 6,
-    "error": null
-   },
-   {
-    "query": "science",
-    "sort": "published_date",
-    "pages": 3,
-    "found": 75,
     "withDemand": 7,
     "error": null
    },
    {
-    "query": "health",
-    "sort": "newly_acquired",
-    "pages": 15,
-    "found": 375,
-    "withDemand": 11,
-    "error": null
-   },
-   {
-    "query": "health",
+    "query": "travel",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
@@ -2073,59 +2128,70 @@
     "error": null
    },
    {
-    "query": "psychology",
+    "query": "essays",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 20,
+    "withDemand": 9,
     "error": null
    },
    {
-    "query": "psychology",
+    "query": "essays",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
-    "withDemand": 7,
+    "withDemand": 6,
     "error": null
    },
    {
-    "query": "self-help",
+    "query": "boston",
     "sort": "newly_acquired",
     "pages": 15,
     "found": 375,
-    "withDemand": 15,
+    "withDemand": 4,
     "error": null
    },
    {
-    "query": "self-help",
+    "query": "boston",
     "sort": "published_date",
     "pages": 3,
     "found": 75,
+    "withDemand": 6,
+    "error": null
+   },
+   {
+    "query": "massachusetts",
+    "sort": "newly_acquired",
+    "pages": 15,
+    "found": 375,
+    "withDemand": 4,
+    "error": null
+   },
+   {
+    "query": "massachusetts",
+    "sort": "published_date",
+    "pages": 3,
+    "found": 75,
+    "withDemand": 10,
+    "error": null
+   },
+   {
+    "query": "race",
+    "sort": "newly_acquired",
+    "pages": 4,
+    "found": 100,
     "withDemand": 2,
     "error": null
    }
   ]
  },
  "otherStatuses": {
-  "In-Process / UNAVAILABLE": 23,
-  "On-Order / ON_ORDER": 26
+  "On-Order / ON_ORDER": 8,
+  "In-Process / UNAVAILABLE": 7
  },
  "unmatchedBranches": [
-  "Malden Public Library",
   "Chelsea Public Library",
-  "BPS- Boston International HS and Newcomers Academy",
-  "BPS- O'Bryant School of Math and Science",
-  "BPL - Central Delivery Desk",
-  "BPS- Boston Latin School",
-  "BPS- Fenway High School",
-  "BPS- Quincy Upper School",
-  "Fisher College Library",
-  "BPS- Ruth Batson Academy",
-  "BPS- Madison Park Technical Vocational HS",
-  "BPS- English High School",
-  "BPS- Boston Adult Technical Academy",
-  "BPS- Boston Latin Academy",
-  "BPS- Boston Collaborative High School"
+  "Malden Public Library"
  ],
- "discoveryCursor": 504
+ "discoveryCursor": 616
 }
