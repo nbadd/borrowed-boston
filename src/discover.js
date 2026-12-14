@@ -13,6 +13,18 @@ export function workKey(b) {
   return `${n(b.title)}|${n(String(b.author).split(',')[0])}`;
 }
 
+// Demand of each tracked title at its latest scan: holds plus copies that are
+// checked out, on a holdshelf or in transit.
+function latestDemand(store, now) {
+  const latest = {};
+  for (const r of store.readSnapshots(now - 4 * DAY)) if (!latest[r.id] || r.t > latest[r.id].t) latest[r.id] = r;
+  const out = {};
+  for (const [id, r] of Object.entries(latest)) {
+    out[id] = (r.h ?? 0) + Object.values(r.br).reduce((s, [, , o, h, tr]) => s + o + h + tr, 0);
+  }
+  return out;
+}
+
 function fillDetails(t, b) {
   if (!t.cover && b.cover) t.cover = b.cover;
   if (!t.description && b.description) t.description = b.description;
@@ -40,7 +52,7 @@ function readWatchlist(root) {
   return fs.readFileSync(f, 'utf8').split('\n').map((l) => l.replace(/#.*/, '').trim()).filter(Boolean);
 }
 
-export async function discover({ client, store, now = Date.now(), fetchImpl = globalThis.fetch, nytKey = process.env.NYT_API_KEY, log = console.log } = {}) {
+export async function discover({ client, store, now = Date.now(), fetchImpl = globalThis.fetch, nytKey = process.env.NYT_API_KEY, log = console.log, cap = POOL.cap } = {}) {
   const pool = store.readPool();
   const candidates = new Map();
   const add = (b, source) => {
@@ -126,25 +138,22 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
   const inPool = new Set(Object.values(pool.titles).map(workKey));
   const fresh = [...candidates.values()]
     .filter((b) => !pool.titles[b.id] && !inPool.has(workKey(b)))
+    .filter((b) => !(pool.relegated?.[b.id] && now - pool.relegated[b.id].at < POOL.relegation.cooldownDays * DAY))
     .filter((b) => b.seed || demand(b) >= DISCOVERY.minDemandToAdmit)
     .sort((a, b) => (b.seed ? Infinity : demand(b)) - (a.seed ? Infinity : demand(a)));
 
   pool.admissions = pool.admissions.filter((t) => t > now - 7 * DAY);
   const size = Object.keys(pool.titles).length;
   const today = pool.admissions.filter((t) => t > now - DAY).length;
-  const bootstrap = size < POOL.bootstrapBelow;
+  const bootstrap = size < Math.min(POOL.bootstrapBelow, cap);
   const room = Math.max(0, Math.min(
-    POOL.cap - size,
+    cap - size,
     (bootstrap ? POOL.bootstrapPerDay : POOL.perDay) - today,
     bootstrap ? Infinity : POOL.perWeek - pool.admissions.length,
   ));
 
   const admitted = [];
-  for (const b of fresh) {
-    if (admitted.length >= room) break;
-    const k = workKey(b);
-    if (inPool.has(k)) continue;
-    inPool.add(k);
+  const admit = (b) => {
     pool.titles[b.id] = {
       id: b.id, title: b.title, subtitle: b.subtitle, author: b.author, isbn: b.isbn, year: b.year, groupKey: b.groupKey,
       cover: b.cover, description: b.description ?? null, tags: b.tags || [],
@@ -152,8 +161,50 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
     };
     pool.admissions.push(now);
     admitted.push(b.title);
+  };
+  const waiting = [];
+  for (const b of fresh) {
+    const k = workKey(b);
+    if (inPool.has(k)) continue;
+    if (admitted.length >= room) { waiting.push(b); continue; }
+    inPool.add(k);
+    admit(b);
+  }
+
+  // Relegation: when the pool is full, a candidate replaces the tracked title
+  // with the least demand if it has clearly more (at least double, and at
+  // least 5 more). This keeps the pool close to the books with the most demand
+  // instead of whichever qualified first. Needs no extra requests: candidates'
+  // demand comes from search results, tracked titles' from their latest scan.
+  const relegated = [];
+  const R = POOL.relegation;
+  if (Object.keys(pool.titles).length >= cap && waiting.length) {
+    const current = latestDemand(store, now);
+    for (const [id, b] of candidates) if (pool.titles[id]) current[id] = demand(b); // fresher, from today's search
+    const swappable = Object.values(pool.titles)
+      .filter((t) => t.source !== 'seed' && now - t.admittedAt > R.minAgeHours * 3600000 && current[t.id] != null)
+      .map((t) => ({ t, d: current[t.id] }))
+      .sort((a, b) => a.d - b.d);
+    for (const c of waiting) {
+      if (relegated.length >= R.maxPerRun || !swappable.length) break;
+      const k = workKey(c);
+      if (inPool.has(k)) continue;
+      const cd = c.seed ? Infinity : demand(c);
+      const w = swappable[0];
+      if (!(cd >= R.ratio * Math.max(w.d, 1) && cd - w.d >= R.minGain)) break; // best remaining candidate can't beat the weakest
+      swappable.shift();
+      delete pool.titles[w.t.id];
+      inPool.delete(workKey(w.t));
+      (pool.relegated ||= {})[w.t.id] = { at: now, demand: w.d, title: w.t.title, by: c.title };
+      inPool.add(k);
+      admit(c);
+      relegated.push(`${w.t.title} (${w.d}) → ${c.title} (${cd})`);
+    }
+    // forget old relegations
+    for (const [id, r] of Object.entries(pool.relegated || {})) if (now - r.at > 30 * DAY) delete pool.relegated[id];
   }
   store.writePool(pool);
+  if (relegated.length) log(`relegation: ${relegated.length} swaps, e.g. ${relegated.slice(0, 3).join('; ')}`);
   const state = store.readState();
   const demandList = [...candidates.values()].map(demand);
   state.discoveryCursor = cursor;
@@ -163,7 +214,8 @@ export async function discover({ client, store, now = Date.now(), fetchImpl = gl
     sweepProgress: `${cursor}/${tasks.length} pages`, refusals: client.refusals,
     candidates: candidates.size,
     withDemand: demandList.filter((d) => d >= DISCOVERY.minDemandToAdmit).length,
-    admitted: admitted.length, searches: Object.values(report),
+    admitted: admitted.length, relegated: relegated.length, relegatedExamples: relegated.slice(0, 10),
+    searches: Object.values(report),
   };
   store.writeState(state);
   log(`discovery: ${requests} searches, ${candidates.size} titles seen, ${state.lastDiscovery.withDemand} with demand ${DISCOVERY.minDemandToAdmit}+, ${admitted.length} admitted, pool now ${Object.keys(pool.titles).length}`);

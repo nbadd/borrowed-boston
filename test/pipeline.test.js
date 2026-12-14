@@ -145,3 +145,29 @@ test('demand counts holds plus copies out, not copies on order', async () => {
   assert.equal(demand({ holds: 161, totalCopies: 178, availableCopies: 6, onOrderCopies: 0 }), 333);
   assert.equal(demand({ holds: null }), 0);
 });
+
+test('a full pool swaps its weakest titles for candidates with clearly more demand', async () => {
+  const { createClient } = await import('../src/catalog.js');
+  const { createSimCatalog } = await import('../src/sim.js');
+  const { createStore } = await import('../src/store.js');
+  const { discover } = await import('../src/discover.js');
+  const fs = await import('node:fs'); const os = await import('node:os'); const path = await import('node:path');
+  const sim = createSimCatalog();
+  const store = createStore(fs.mkdtempSync(path.join(os.tmpdir(), 'bib-rel-')));
+  const now = sim.now;
+  // A full pool of 5 quiet titles, added two days ago, each last seen with demand 1.
+  const pool = { titles: {}, admissions: [] };
+  for (let i = 0; i < 5; i++) {
+    const id = `QUIET${i}`;
+    pool.titles[id] = { id, title: `Quiet ${i}`, author: 'Nobody', admittedAt: now - 2 * 86400000, source: 'search:x' };
+    store.appendSnapshots([{ t: now - 3600000, id, h: 1, br: { central: [2, 2, 0, 0, 0] } }]);
+  }
+  store.writePool(pool);
+  await discover({ client: createClient({ fetchImpl: sim.fetchImpl, delayMs: 0, pauseMs: 0 }), store, now, nytKey: null, log: () => {}, cap: 5 });
+  const after = store.readPool();
+  assert.equal(Object.keys(after.titles).length, 5, 'pool stays at the cap');
+  const quietLeft = Object.keys(after.titles).filter((id) => id.startsWith('QUIET')).length;
+  assert.ok(quietLeft < 5, 'some quiet titles were replaced');
+  assert.equal(Object.keys(after.relegated).length, 5 - quietLeft);
+  assert.ok(store.readState().lastDiscovery.relegated > 0);
+});

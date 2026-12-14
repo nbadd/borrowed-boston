@@ -61,4 +61,10 @@ console.log(`generated ${new Date(r.generatedAt).toLocaleString()}, ${r.totals.t
 console.log(`checkouts seen in last 28 days: ${r.totals.borrows28}, history: ${r.historyDays} days${r.provisional ? " (provisional)" : ""}`);
 console.log(`books with covers ${b.filter(x=>x.cover).length}/${b.length}, descriptions ${b.filter(x=>x.description).length}, tags ${b.filter(x=>(x.tags||[]).length).length}`);
 }catch(e){console.log("could not read rankings.json from the live site")}})'
+echo "-- last discovery"
+curl -s --max-time 20 "https://raw.githubusercontent.com/$REPO/main/data/state.json?$(date +%s)" | node -e '
+let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const d=JSON.parse(s).lastDiscovery||{};
+console.log(`added ${d.admitted ?? "?"}, swapped ${d.relegated ?? 0}, refusals ${d.refusals ?? 0}, search ${d.sweepProgress ?? "?"}`);
+(d.relegatedExamples||[]).slice(0,3).forEach(x=>console.log("  swap: "+x));
+}catch(e){console.log("could not read state.json")}})'
 echo "== done =="

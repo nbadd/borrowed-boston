@@ -111,9 +111,9 @@ function methodology() {
   <h3>Neighborhoods</h3>
   <p>Each branch gets its own ranking: ln(1 + B) + 0.25 &times; ln(1 + copies out now), counting only copies that belong to that branch. A neighborhood favorite is a book in the top five at two or more of the area's branches.</p>
   <h3>Which books</h3>
-  <p>Adult physical books only. Candidates come from two places. Every run reads BPL's Lucky Day collection, the extra copies the library buys of the titles it expects the most demand for. And every day the site searches the catalog across dozens of genres and subjects for recently added and published books. From those, it keeps up to 360 with the most demand (holds plus copies checked out, at least 8 to join). A title leaves after a month with fewer than 10 holds, fewer than 10 checkouts and no change on the shelves. Copies at other libraries in the network, such as Malden and Chelsea, aren't counted.</p>
+  <p>Adult physical books only. Candidates come from two places. Every run reads BPL's Lucky Day collection, the extra copies the library buys of the titles it expects the most demand for. And every day the site searches the catalog across dozens of genres and subjects for recently added and published books. From those, it keeps up to 500 with the most demand (holds plus copies checked out, at least 8 to join). A title leaves after a month with fewer than 10 holds, fewer than 10 checkouts and no change on the shelves. Copies at other libraries in the network, such as Malden and Chelsea, aren't counted.</p>
   <h3>Caveats</h3>
-  <p>Scores are a ranking, not a count of readers. Books outside the 360 aren't ranked. ${D.provisional ? 'Until four weeks of scans exist, rankings are provisional: checkouts per covered day are scaled up to a 28-day window, and early lists lean on copies out and holds.' : ''}</p>`;
+  <p>Scores are a ranking, not a count of readers. Books outside the 500 aren't ranked. ${D.provisional ? 'Until four weeks of scans exist, rankings are provisional: checkouts per covered day are scaled up to a 28-day window, and early lists lean on copies out and holds.' : ''}</p>`;
 }
 
 function render() {

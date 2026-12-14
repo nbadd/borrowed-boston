@@ -102,14 +102,21 @@ export const DISCOVERY = {
 };
 
 export const POOL = {
-  cap: 360,
+  cap: 500,
   perDay: 10,
   perWeek: 40,
   // Until the pool is full, fill it quickly; after that, turnover is slow so
   // rankings stay stable.
-  bootstrapBelow: 360,
-  bootstrapPerDay: 400,
+  bootstrapBelow: 500,
+  bootstrapPerDay: 1000, // effectively no daily limit until the pool is full
   protectedDays: 28,
+  relegation: {
+    ratio: 2, // a candidate needs at least double the weakest tracked title's demand…
+    minGain: 5, // …and at least 5 more
+    minAgeHours: 6, // titles added in the last 6 hours can't be replaced yet
+    maxPerRun: 60,
+    cooldownDays: 3, // a replaced title can't come straight back
+  },
   retire: { maxHolds: 10, maxLoans: 10, coveredDays: 24, quietDays: 30 },
 };
 
